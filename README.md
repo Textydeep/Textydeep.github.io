@@ -279,5 +279,7 @@ repository `Textydeep.github.io`, the branch `main`, and the token is a
 fine-grained one limited to this repository with Contents read and write.
 
 The old site (`Textydeep/Deepayan-Banik`) and the old blog
-(`Textydeep/Blog_DB`) now only forward here. Their last full versions are
-tagged `last-full-site` in each repository.
+(`Textydeep/Blog_DB`) are no longer published: GitHub Pages is switched off
+for both, and the repositories are kept as they were. Their old addresses
+under `textydeep.github.io/` now fall through to this site's `404.html`, which
+sends the visitor to the front page.
