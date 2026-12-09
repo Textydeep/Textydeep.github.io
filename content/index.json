@@ -55,9 +55,9 @@
       "blurb": "From Aerospace Engineering to Astrophysics - classical and continuum mechanics",
       "links": [
         "education",
+        "publications",
         "research",
         "teaching",
-        "publications",
         "conferences",
         "collaborators"
       ],
@@ -794,6 +794,7 @@
       "blurb": "Ten papers out, two more in preparation",
       "links": [],
       "posts": [
+        "2026-12-07-planetary-atmospheres-as-bells",
         "2025-09-12-planetary-rhythms",
         "2025-05-20-meridional-circulation-molecular-weighted",
         "2025-01-23-humanitys-last-exam",
@@ -1662,7 +1663,8 @@
       "date": "2026-12-07",
       "place": null,
       "categories": [
-        "planets"
+        "planets",
+        "publications"
       ],
       "tags": [],
       "order": 0,

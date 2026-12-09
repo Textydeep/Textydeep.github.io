@@ -5,7 +5,8 @@
   "date": "2026-12-07",
   "place": null,
   "categories": [
-    "planets"
+    "planets",
+    "publications"
   ],
   "tags": [],
   "body": "In the most recent paper on the atmospheric dynamics of variably irradiated planets, we found their thermal response to changing irradiation to be akin to forced damped harmonic oscillators. **They ring at a particular frequency** ie. the thermal contrast, or the difference between day and night side temperatures undergoes a resonant amplification when waves travel across the planet and interfere constructively!\n\nWe showed this with a shallow water model by reducing the set of mass and momentum balance PDEs to a single second order ODE and comparing with full blown nonlinear numerical solutions. \n\nThis could have interesting consequences such has might side warming on tidally locked planets and phase curve modulations at the forced frequency.",
@@ -22,5 +23,5 @@
   ],
   "order": 0,
   "createdAt": "2026-12-07T11:12:09Z",
-  "updatedAt": "2026-12-07T11:20:16Z"
+  "updatedAt": "2026-12-08T03:31:02Z"
 }
