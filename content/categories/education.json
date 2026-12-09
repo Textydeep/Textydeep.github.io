@@ -1,0 +1,27 @@
+{
+  "id": "education",
+  "title": "Education",
+  "blurb": "Aerospace Engineering to Theoretical and Computational Physics, 2014 onward",
+  "links": [
+    "phd-toronto",
+    "mtech-iitk",
+    "btech-iiest"
+  ],
+  "posts": [],
+  "order": 0,
+  "pinnedPosts": [],
+  "pinnedLinks": [],
+  "images": [
+    {
+      "src": "/media/categories/education/01.webp",
+      "thumb": "/media/categories/education/01.thumb.webp",
+      "w": 612,
+      "h": 612,
+      "lqip": "data:image/webp;base64,UklGRlACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggYgAAADACAJ0BKhAAEAADgFolpAAvgD+AZafzl3AAAP7378bnhR0jKUMKaU91PceaLe6eIfWtv1uBiHdPhe/QXyNkqSKXogNO46FFkGzjSfHki3bvC+ezfRKzXsYgyRT9NPHaMAAA",
+      "alt": "",
+      "caption": ""
+    }
+  ],
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-12-05T17:29:51Z"
+}

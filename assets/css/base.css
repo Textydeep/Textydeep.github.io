@@ -1,0 +1,263 @@
+/* Tokens, reset, and the page chrome.
+   Grey, and one accent. Hierarchy comes from type, weight and space; the
+   accent (a violet, a hue the pie chart does not use) marks where you are and what responds to
+   you, and is kept rare so that it goes on meaning something. */
+
+@font-face {
+  font-family: "Outfit";
+  src: url("/assets/fonts/outfit-latin.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --paper: #FFFFFF;
+  --paper-2: #FAFAF9;
+  --ink: #17181B;
+  --ink-2: rgba(23, 24, 27, 0.66);
+  --ink-3: rgba(23, 24, 27, 0.44);
+  --rule: rgba(23, 24, 27, 0.12);
+  --rule-strong: rgba(23, 24, 27, 0.26);
+  --wash: rgba(23, 24, 27, 0.04);
+  --focus: #6D3FD1;
+  --accent: #6D3FD1;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 30px rgba(0, 0, 0, 0.07);
+
+  /* One radius scale, so every rounded corner on the site traces to here. */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 24px;
+
+  /* Two shades for alternating cards, close enough not to compete with a
+     photograph, distinct enough to read as a stripe. */
+  --card-a: #F5F5F7;
+  --card-b: #EBEBEF;
+
+  --font: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, "SF Mono", monospace;
+
+  /* A real scale rather than a handful of sizes. */
+  --t-display: clamp(3rem, 1.3rem + 6.6vw, 6.5rem);
+  --t-title:   clamp(2.2rem, 1.2rem + 3.6vw, 4rem);
+  --t-head:    clamp(1.3rem, 1.05rem + 0.85vw, 1.7rem);
+  --t-lead:    clamp(1.08rem, 1rem + 0.4vw, 1.3rem);
+  --t-body:    1.06rem;
+  --t-small:   0.92rem;
+  --t-label:   0.78rem;
+
+  /* Held near sixty-eight characters, which is what makes a line comfortable. */
+  --measure: 34em;
+
+  --quick: 0.2s;
+  --slow: 0.45s;
+  --ease: cubic-bezier(0.22, 0.65, 0.24, 1);
+  --sidebar: 16.5rem;
+  --topbar: 3.3rem;
+}
+
+:root[data-theme="dark"] {
+  --paper: #101114;
+  --paper-2: #16171B;
+  --ink: #EDEEF0;
+  --ink-2: rgba(237, 238, 240, 0.66);
+  --ink-3: rgba(237, 238, 240, 0.42);
+  --rule: rgba(237, 238, 240, 0.14);
+  --rule-strong: rgba(237, 238, 240, 0.30);
+  --wash: rgba(237, 238, 240, 0.05);
+  --focus: #B8A1FF;
+  --accent: #B8A1FF;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 16px 40px rgba(0, 0, 0, 0.5);
+  --card-a: #1B1C20;
+  --card-b: #232429;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Any "display" rule below would otherwise beat the browser's own handling of
+   the hidden attribute, and elements marked hidden would still show. */
+[hidden] { display: none !important; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+::selection { background: var(--accent); color: var(--paper); }
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font);
+  font-size: var(--t-body);
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.004em;
+}
+
+/* The window scrolls, and only the window. The index stays put by being sticky
+   rather than by living in its own scroll box — nesting scroll containers is
+   what made this fragile before. */
+
+button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: var(--r-sm); }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px;
+  margin: -1px; padding: 0; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute; left: 0.75rem; top: -4rem; z-index: 60;
+  padding: 0.6rem 1rem; border-radius: var(--r-sm);
+  background: var(--paper); color: var(--ink);
+  box-shadow: var(--shadow); text-decoration: none;
+  transition: top var(--quick) var(--ease);
+}
+.skip-link:focus { top: 0.75rem; }
+
+/* ---------- the top bar --------------------------------------------------- */
+
+.topbar {
+  flex: none;
+  position: sticky;
+  top: 0;
+  min-height: var(--topbar);
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.7rem clamp(0.9rem, 3vw, 1.6rem);
+  border-bottom: 1px solid var(--rule);
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(12px);
+}
+
+.topbar__name {
+  font-size: var(--t-small);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* One step to every post, from anywhere. */
+.topbar__link {
+  flex: none;
+  font-size: var(--t-small);
+  font-weight: 500;
+  color: var(--ink-2);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color var(--quick) var(--ease);
+}
+.topbar__link:hover { color: var(--accent); }
+.topbar__link[aria-current="page"] { color: var(--ink); font-weight: 600; }
+
+.crumbs {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
+  color: var(--ink-3);
+  font-size: var(--t-small);
+}
+.crumbs::-webkit-scrollbar { display: none; }
+.crumbs__step {
+  padding: 0.15rem 0.2rem;
+  color: var(--ink-3);
+  transition: color var(--quick) var(--ease);
+}
+.crumbs__step:hover { color: var(--ink); }
+.crumbs__step.is-current { color: var(--ink); cursor: default; }
+.crumbs__sep { opacity: 0.5; }
+.crumbs__gap { color: var(--ink-3); letter-spacing: 0.1em; cursor: default; }
+/* Shortened (see drawCrumbs): nothing scrolls, and the last step gives way. */
+.crumbs.is-short { overflow: hidden; }
+.crumbs.is-short > * { flex: none; }
+.crumbs.is-short .crumbs__step.is-current { flex: 0 1 auto; min-width: 0; }
+.crumbs.is-short .crumbs__step.is-current .crumbs__label {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tool {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.36rem 0.6rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-sm);
+  /* Its own size, not the label token: the top bar's height is what the
+     slide-in index sits under, so its buttons must not grow with the type. */
+  font-size: 0.71rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  transition: color var(--quick) var(--ease), border-color var(--quick) var(--ease);
+}
+.tool:hover { color: var(--ink); border-color: var(--rule-strong); }
+
+.tool__bars {
+  width: 13px; height: 10px;
+  border-top: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  position: relative;
+}
+.tool__bars::after {
+  content: ""; position: absolute; left: 0; top: 3.5px;
+  width: 100%; border-top: 1.5px solid currentColor;
+}
+
+/* A sun that becomes a crescent once the dark version is on. */
+.tool--theme { padding: 0.36rem 0.5rem; }
+.tool__sun {
+  position: relative;
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow:
+    0 -7px 0 -3px currentColor, 0 7px 0 -3px currentColor,
+    -7px 0 0 -3px currentColor, 7px 0 0 -3px currentColor,
+    -5px -5px 0 -3.2px currentColor, 5px 5px 0 -3.2px currentColor,
+    -5px 5px 0 -3.2px currentColor, 5px -5px 0 -3.2px currentColor;
+}
+.tool[aria-pressed="true"] .tool__sun { box-shadow: none; }
+.tool[aria-pressed="true"] .tool__sun::after {
+  content: "";
+  position: absolute;
+  inset: -3px -3px -3px 3px;
+  border-radius: 50%;
+  background: var(--paper);
+}
+
+.label {
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.noscript { max-width: 34rem; margin: 4rem auto; padding: 0 1.25rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

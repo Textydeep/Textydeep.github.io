@@ -1,0 +1,40 @@
+{
+  "id": "2022-09-15-regolith-flow-top-shaped-asteroids",
+  "title": "Why rubble piles are shaped like spinning tops",
+  "subtitle": "Non-Newtonian granular rheology, and spin evolution over long timescales",
+  "date": "2022-09-15",
+  "place": null,
+  "categories": [
+    "asteroids",
+    "publications",
+    "mtech-iitk"
+  ],
+  "tags": [
+    "asteroids",
+    "granular flow"
+  ],
+  "body": "Bennu and Ryugu are not solid rocks. They are loose piles of rubble held together by very little gravity, and both have that distinctive spinning-top profile with an equatorial ridge.\n\n## The mechanism\n\nSpin up a body like that and surface material starts to move. Where it ends up changes the mass distribution, which changes the moment of inertia, which changes the spin. It is a feedback loop that runs over millions of years.\n\nI wrote finite-volume codes for non-Newtonian granular rheology to follow that redistribution properly, rather than assuming where the material goes.\n\n*With Kumar Gaurav and Ishan Sharma. Proceedings of the Royal Society A, 2022.*",
+  "media": [
+    {
+      "src": "/media/posts/2022-09-15-regolith-flow-top-shaped-asteroids/01.jpg",
+      "thumb": "/media/posts/2022-09-15-regolith-flow-top-shaped-asteroids/01.thumb.jpg",
+      "w": 1200,
+      "h": 698,
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAACQAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgACQAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A4Rp9OfTYbdLYicPlpN3UdxWaVjEcmFOdw2nI4HOQffpUFFAH/9k=",
+      "alt": "Ryugu, Bennu and Itokawa compared by size",
+      "caption": "Ryugu, Bennu, Itokawa. Two of the three have the top shape"
+    },
+    {
+      "src": "/media/posts/2022-09-15-regolith-flow-top-shaped-asteroids/02.jpg",
+      "thumb": "/media/posts/2022-09-15-regolith-flow-top-shaped-asteroids/02.thumb.jpg",
+      "w": 1000,
+      "h": 740,
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAADAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgADAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A57w5pVpPbNe3G2Q5KhTzj8PU1S8RWdrDIssGFJ42j0HesrTL6eyn/ckYfgg9Kpzzy3EhklbcTSGf/9k=",
+      "alt": "Asteroid surface illustration",
+      "caption": "The surface material is the whole story"
+    }
+  ],
+  "order": 0,
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-08-24T09:00:00Z"
+}

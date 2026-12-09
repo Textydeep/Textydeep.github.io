@@ -1,0 +1,53 @@
+name: Refresh the front page
+
+# The phone app publishes content/ and media/ and nothing else. The words that
+# search engines read (the head and opening of index.html, sitemap.xml and
+# robots.txt) are written from content/profile.json and the areas by
+# tools/build_seo.py, which the phone cannot run. This job runs it after every
+# push that could change them, and commits the result when it differs.
+#
+# It touches only those three files, which the app never writes, and the app
+# builds each of its pushes on the newest commit, so the two cannot overwrite
+# each other. A commit made here does not start any workflow, so it cannot loop.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "tools/build_seo.py"
+      - "index.html"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-seo
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Write the head, the opening and the sitemap again
+        run: python3 tools/build_seo.py
+
+      - name: Commit them if they changed
+        run: |
+          if git diff --quiet -- index.html sitemap.xml robots.txt; then
+            echo "Nothing to refresh."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html sitemap.xml robots.txt
+          git commit -m "Refresh the front page from the content"
+          # The phone may have published again meanwhile; go on top of it.
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

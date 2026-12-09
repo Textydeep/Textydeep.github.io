@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<script>
+  // GitHub Pages serves this for any unknown path. Everything real lives behind
+  // a hash address, so send the visitor home and keep what they asked for.
+  var target = "/" + (location.hash || "");
+  location.replace(target);
+</script>
+<meta http-equiv="refresh" content="0; url=/">
+</head>
+<body><p>Taking you <a href="/">back to the start</a>&hellip;</p></body>
+</html>

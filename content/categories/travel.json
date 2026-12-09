@@ -1,0 +1,36 @@
+{
+  "id": "travel",
+  "title": "Travel",
+  "blurb": "Conferences, mountains, and cities walked until they make sense",
+  "links": [
+    "conferences",
+    "mountains",
+    "cities"
+  ],
+  "posts": [],
+  "order": 3,
+  "pinnedPosts": [],
+  "pinnedLinks": [],
+  "images": [
+    {
+      "src": "/media/categories/travel/01.webp",
+      "thumb": "/media/categories/travel/01.thumb.webp",
+      "w": 1600,
+      "h": 1600,
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoQABAAA4BaJaACdAELTs/DTAAA/eJ0+giVACMwM8uH0GjDTQRZH2VL1p3OpITz/OSCuZPiKPl1ORgbDYV+2ycBFqVjKFnOJfGcQDtRyPbcyC4FkWMAy7H0a73DUH5IAAA=",
+      "alt": "A river city with an arched bridge and orange roofs",
+      "caption": ""
+    },
+    {
+      "src": "/media/categories/travel/02.webp",
+      "thumb": "/media/categories/travel/02.thumb.webp",
+      "w": 768,
+      "h": 768,
+      "lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQABAAA4BaJQBOgBYBuDMjoAD+6saojvll+nGepU3Ewayj5oWmPcfv+Iph8vqp1JLTLe0TbFNmyYAA",
+      "alt": "A person sitting by a lake with a goose in front",
+      "caption": ""
+    }
+  ],
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-12-07T17:20:05Z"
+}

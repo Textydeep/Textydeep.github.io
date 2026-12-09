@@ -1,0 +1,31 @@
+{
+  "id": "2025-01-23-humanitys-last-exam",
+  "title": "Humanity's Last Exam",
+  "subtitle": "Writing physics questions that current models cannot answer",
+  "date": "2025-01-23",
+  "place": null,
+  "categories": [
+    "ai-and-computing",
+    "publications"
+  ],
+  "tags": [
+    "LLM",
+    "benchmark",
+    "Nature"
+  ],
+  "body": "A benchmark of expert-level academic questions, assembled to measure where frontier models actually stop. I contributed physics questions.\n\nWriting a good question for this is harder than it sounds. It has to be unambiguous, have one defensible answer, be answerable by a human expert, and **not** be answerable by a very good model. That last constraint is a moving target and it moved while we wrote.\n\nWhat I took from it: the failures are rarely about knowledge. They are about holding several constraints at once while reasoning several steps forward.\n\n*Several authors including D Banik. Nature, 2025.*",
+  "media": [
+    {
+      "src": "/media/posts/2025-01-23-humanitys-last-exam/01.jpg",
+      "thumb": "/media/posts/2025-01-23-humanitys-last-exam/01.thumb.jpg",
+      "w": 1232,
+      "h": 1600,
+      "lqip": "data:image/jpeg;base64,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",
+      "alt": "Abstract image about agentic coding",
+      "caption": "The other half of my computational life"
+    }
+  ],
+  "order": 0,
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-08-24T09:00:00Z"
+}

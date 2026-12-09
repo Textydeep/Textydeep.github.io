@@ -1,0 +1,39 @@
+{
+  "id": "2026-06-15-symbolic-regression-dispersion",
+  "title": "Dispersion relations from data",
+  "subtitle": "PySR and Dedalus",
+  "date": "2026-06-15",
+  "place": null,
+  "categories": [
+    "ai-and-computing"
+  ],
+  "tags": [
+    "symbolic regression",
+    "PySR",
+    "Dedalus"
+  ],
+  "body": "I ran shallow water simulations in Dedalus, threw away every label, and handed the raw output to PySR.\n\nIt recovered the exact wave dispersion relation. Not an approximation of it to within a few percent, but the expression, to near machine precision.\n\nI want to be careful about what that does and does not show. It did not discover new physics. It recovered known physics from data with no hints, which is the necessary first thing to demonstrate before anyone can reasonably ask for the other.",
+  "media": [
+    {
+      "src": "/media/posts/2026-06-15-symbolic-regression-dispersion/01.jpg",
+      "thumb": "/media/posts/2026-06-15-symbolic-regression-dispersion/01.thumb.jpg",
+      "w": 1552,
+      "h": 507,
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAbgBuAAD/4QCARXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAIdpAAQAAAABAAAATgAAAAAAAABuAAAAAQAAAG4AAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAAABCgAwAEAAAAAQAAAAUAAAAA/+0AOFBob3Rvc2hvcCAzLjAAOEJJTQQEAAAAAAAAOEJJTQQlAAAAAAAQ1B2M2Y8AsgTpgAmY7PhCfv/AABEIAAUAEAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2wBDAAwMDAwMDBQMDBQdFBQUHScdHR0dJzEnJycnJzE7MTExMTExOzs7Ozs7OztHR0dHR0dTU1NTU11dXV1dXV1dXV3/2wBDAQ4PDxgWGCgWFihhQjZCYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWH/3QAEAAH/2gAMAwEAAhEDEQA/APUCCc80Y54pT1NHcUAf/9k=",
+      "alt": "Plots of the simulation dataset",
+      "caption": "The unlabelled data it was given"
+    },
+    {
+      "src": "/media/posts/2026-06-15-symbolic-regression-dispersion/02.jpg",
+      "thumb": "/media/posts/2026-06-15-symbolic-regression-dispersion/02.thumb.jpg",
+      "w": 1600,
+      "h": 310,
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAAwAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgAAwAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A89RiVAOOnoKRicdvypE6D6UHoaQz/9k=",
+      "alt": "Panel of results from the symbolic regression run",
+      "caption": "What came back out"
+    }
+  ],
+  "order": 0,
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-12-07T10:30:18Z"
+}

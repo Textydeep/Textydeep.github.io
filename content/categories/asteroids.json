@@ -1,0 +1,15 @@
+{
+  "id": "asteroids",
+  "title": "Asteroids",
+  "blurb": "Granular flow and spin evolution on rubble piles",
+  "links": [],
+  "posts": [],
+  "order": 2,
+  "pinnedPosts": [
+    "2023-08-22-the-discrete-element-method"
+  ],
+  "pinnedLinks": [],
+  "images": [],
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-12-07T05:57:28Z"
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- The picture that shows when the site's address is shared: 1200 x 630.
+     Drawn as a page in the site's own type and photographed by make_card.py.
+     The words come from content/profile.json, so it follows the profile. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Share card</title>
+<link rel="stylesheet" href="/assets/css/base.css">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    display: flex; flex-direction: row; align-items: center; gap: 64px;
+    min-height: 0;
+    padding: 0 84px; box-sizing: border-box;
+    color: #fff;
+    background:
+      radial-gradient(ellipse at center, rgba(4,6,11,0.35) 0%, rgba(4,6,11,0.72) 100%),
+      #04060B url("/assets/img/jupiter-south-pole-1800.webp") center / 1500px;
+  }
+  img {
+    flex: none; width: 300px; height: 300px; border-radius: 50%; object-fit: cover;
+    box-shadow: 0 0 0 6px rgba(255,255,255,0.85), 0 18px 50px rgba(0,0,0,0.5);
+  }
+  h1 {
+    margin: 0; font-size: 92px; font-weight: 700; line-height: 0.98;
+    letter-spacing: -0.045em; text-shadow: 0 2px 18px rgba(0,0,0,0.65);
+  }
+  p {
+    margin: 22px 0 0; font-size: 36px; font-weight: 500; line-height: 1.25;
+    color: rgba(255,255,255,0.9); text-shadow: 0 2px 14px rgba(0,0,0,0.65);
+  }
+  small { display: block; margin-top: 30px; font-size: 26px; color: #B8A1FF; font-weight: 600; }
+</style>
+</head>
+<body>
+<img id="photo" alt="">
+<div>
+  <h1 id="name"></h1>
+  <p id="line"></p>
+  <small id="where"></small>
+</div>
+<script>
+fetch('/content/profile.json').then((r) => r.json()).then((p) => {
+  document.getElementById('photo').src = p.photo;
+  document.getElementById('name').textContent = p.name;
+  document.getElementById('line').textContent = p.tagline || '';
+  document.getElementById('where').textContent = (p.siteUrl || '').replace(/^https?:\/\//, '');
+});
+</script>
+</body>
+</html>

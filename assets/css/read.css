@@ -1,0 +1,376 @@
+/* Category pages, Latest, and posts. Type, rules and space. */
+
+.read {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 5vh, 3.6rem) clamp(1.2rem, 4vw, 2.6rem) 6rem;
+  animation: read-in var(--slow) var(--ease) backwards;
+}
+@keyframes read-in { from { opacity: 0; transform: translateY(6px); } }
+
+.read__head { max-width: var(--measure); }
+
+/* A category with pictures of its own: the carousel and the words sit side by
+   side on a wide screen, stacked on a phone — the same split the landing page
+   uses for an area, written as its own rule so neither risks the other. */
+.read__head--media {
+  max-width: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: clamp(1.6rem, 4vw, 3rem);
+  align-items: center;
+}
+.read__head--media .read__head__words { max-width: var(--measure); }
+@media (max-width: 48rem) {
+  .read__head--media { grid-template-columns: minmax(0, 1fr); }
+}
+
+.read__title {
+  font-size: var(--t-title);
+  font-weight: 650;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.read__blurb {
+  margin-top: 0.7rem;
+  font-size: var(--t-lead);
+  line-height: 1.45;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+
+.read__section { margin-top: 3rem; }
+.read__section > .label {
+  padding-bottom: 0.7rem;
+  display: block;
+}
+
+.read__empty { margin-top: 2rem; color: var(--ink-3); }
+
+/* ---------- the rows of a list ---------------------------------------------
+   One layout for both kinds of row, and the same one the app uses: words on
+   the left, the row's own first picture held square on the right. A row with
+   no picture simply lets its words run the full width. */
+
+.entries,
+.posts {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.entry,
+.post-row {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.9rem 1.25rem;
+  border-radius: var(--r-md);
+  transition: background var(--quick) var(--ease);
+}
+/* Alternating by position in the list, not by the row's own type — every row
+   is a lone <li> child, so the stripe has to come from further up. Hover
+   deepens the row's own shade rather than swapping it for the other one,
+   which would flatten the alternation into a flicker. */
+.entries > li:nth-child(odd) .entry,
+.posts > li:nth-child(odd) .post-row { background: var(--card-a); }
+.entries > li:nth-child(even) .entry,
+.posts > li:nth-child(even) .post-row { background: var(--card-b); }
+.entries > li .entry:hover,
+.posts > li .post-row:hover { filter: brightness(0.96); }
+
+.row__words {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: block;
+}
+.row__words > span { display: block; }
+
+.row__shot {
+  flex: 0 0 auto;
+  display: block;
+  width: 9.5rem;
+  height: 9.5rem;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+.row__shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The quiet last line: where a post is filed, or that a row is pinned. */
+.row__note {
+  margin-top: 0.4rem;
+  font-size: var(--t-small);
+  color: var(--ink-3);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.entry__name,
+.post-row__title {
+  font-size: var(--t-head);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.028em;
+  transition: color var(--quick) var(--ease);
+}
+/* The accent answers the pointer: the row you are about to open says so. */
+.entry:hover .entry__name,
+.post-row:hover .post-row__title { color: var(--accent); }
+.post-row__title { text-wrap: balance; }
+
+.entry__blurb,
+.post-row__sub {
+  margin-top: 0.2rem;
+  max-width: var(--measure);
+  color: var(--ink-2);
+  font-size: var(--t-small);
+  line-height: 1.45;
+}
+/* What sits immediately beneath, as plain text. Not links: it is there to say
+   what you are about to open, not to be another thing to aim at. */
+.entry__within {
+  margin-top: 0.45rem;
+  max-width: var(--measure);
+  font-size: var(--t-small);
+  color: var(--ink-3);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* The date sits above the title, small, as it does in the app. */
+.post-row__when {
+  margin-bottom: 0.15rem;
+  font-size: var(--t-small);
+  color: var(--ink-3);
+}
+
+/* The year, oversized and in the accent: the one loud thing on Latest. */
+.year {
+  margin-top: 3.2rem;
+  padding-bottom: 0.6rem;
+  font-size: var(--t-title);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: var(--accent);
+}
+.year:first-of-type { margin-top: 1.8rem; }
+
+/* ---------- rows with a preview ---------------------------------------------
+   A row can open with a few lines of what it leads to (see previewer in
+   rows.js). The picture keeps its size and floats, so those lines run beside
+   it and then beneath it.
+
+   The list item is the card here, not the button: where rows sit two across,
+   a stretched button would centre its words, and both cards must start at
+   the top. The button's own ::before covers the whole card, so all of it
+   still opens. */
+.peek-card {
+  position: relative;
+  border-radius: var(--r-md);
+  transition: filter var(--quick) var(--ease);
+}
+.entries > li.peek-card:nth-child(odd),
+.posts > li.peek-card:nth-child(odd) { background: var(--card-a); }
+.entries > li.peek-card:nth-child(even),
+.posts > li.peek-card:nth-child(even) { background: var(--card-b); }
+li.peek-card.peek-card:nth-child(n) > .row--peek { background: none; filter: none; }
+.peek-card:hover { filter: brightness(0.96); }
+
+.row--peek { display: block; border-radius: inherit; }
+.row--peek::before { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.row--peek::after { content: ""; display: block; clear: both; }
+.row--peek .row__shot { float: right; margin: 0.15rem 0 0.5rem 1.2rem; }
+.row__words > .row__peek {
+  margin-top: 0.55rem;
+  font-size: var(--t-small);
+  line-height: 1.5;
+  color: var(--ink-2);
+  /* A poem's preview keeps its line breaks. */
+  white-space: pre-line;
+}
+.row__words > .row__peek.is-pending { min-height: 6em; }
+
+/* ---------- Latest ---------------------------------------------------------
+   Two to a row, as the newest posts are on the landing page, and each row
+   opens with a few lines of the post itself. The picture keeps its size and
+   floats, so those lines run beside it and then beneath it. */
+
+.read--latest { max-width: 76rem; }
+.read--latest .posts { gap: 1rem; }
+.read--latest .peek-card { border-radius: var(--r-lg); }
+.read--latest .row--peek { padding: 1.1rem 1.25rem; }
+
+@media (min-width: 71rem) {
+  .read--latest .posts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  /* A chequerboard, so neighbours differ both across and down. */
+  .read--latest .posts > li:nth-child(4n + 1),
+  .read--latest .posts > li:nth-child(4n + 4) { background: var(--card-a); }
+  .read--latest .posts > li:nth-child(4n + 2),
+  .read--latest .posts > li:nth-child(4n + 3) { background: var(--card-b); }
+}
+
+@media (max-width: 34rem) {
+  .entry,
+  .post-row { gap: 0.9rem; padding: 0.8rem 1rem; }
+  .row__shot { width: 7rem; height: 7rem; }
+}
+
+/* ---------- a post -------------------------------------------------------- */
+
+/* The words keep their measure; the pictures and the title are let out of
+   it, so a photograph is not held to the width of a paragraph. */
+.article { max-width: 46rem; margin: 0 auto; container-type: inline-size; }
+.article > * { max-width: var(--measure); margin-left: auto; margin-right: auto; }
+.article > .carousel,
+.article > .article__title,
+.article > .article__when,
+.article > .article__sub { max-width: none; }
+.article__when {
+  font-weight: 600;
+  font-size: var(--t-label);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.article__title {
+  margin-top: 0.5rem;
+  font-size: var(--t-title);
+  font-weight: 650;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.article__sub {
+  margin-top: 0.6rem;
+  font-size: var(--t-lead);
+  line-height: 1.45;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+
+/* A post with pictures: the panel and the title side by side, as on a
+   category's page. The title is set a little smaller than a category's name,
+   since a post's title is usually a sentence and has only half the width. */
+.article__head { margin-bottom: clamp(1.8rem, 4vh, 2.8rem); }
+.article__head .article__title { font-size: clamp(2.2rem, 3.4vw, 3rem); line-height: 1.05; }
+/* Stacked on a narrow screen, the words go first, so the title is the first
+   thing seen and the picture follows it. */
+@media (max-width: 48rem) {
+  .article__head .read__head__words { order: -1; }
+}
+
+/* ---------- the swipeable image panel -------------------------------------- */
+
+.carousel { margin: 0 0 2.4rem; }
+
+.carousel__track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  border-radius: var(--r-lg);
+}
+.carousel__track::-webkit-scrollbar { display: none; }
+
+.carousel__slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--wash);
+}
+.carousel__slide img { width: 100%; height: 100%; object-fit: cover; }
+
+.carousel__dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+}
+.carousel__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--rule-strong);
+  padding: 0;
+  transition: background var(--quick) var(--ease), transform var(--quick) var(--ease);
+}
+.carousel__dot.is-active { background: var(--accent); transform: scale(1.4); }
+
+.carousel__caption {
+  margin-top: 0.55rem;
+  font-size: var(--t-small);
+  color: var(--ink-3);
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* On a category's own head the carousel fills its column, no extra margin. */
+.read__head--media .carousel { margin: 0; }
+
+.prose { font-size: var(--t-body); line-height: 1.75; }
+.prose > * + * { margin-top: 1.1rem; }
+.prose h2, .prose h3, .prose h4 {
+  margin-top: 2.4rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+.prose h2 { font-size: var(--t-head); }
+.prose h3 { font-size: 1.1rem; }
+.prose h4 { font-size: 1rem; }
+.prose ul, .prose ol { padding-left: 1.3rem; }
+.prose li + li { margin-top: 0.35rem; }
+.prose a { color: var(--accent); text-underline-offset: 3px; }
+/* A picture in the text is let out past the measure, to the width of the
+   article around it, and kept centred on the column of words. */
+.prose img {
+  border-radius: var(--r-md);
+  width: min(46rem, 100cqw);
+  max-width: none;
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+.prose blockquote {
+  padding-left: 1.1rem;
+  border-left: 2px solid var(--rule-strong);
+  color: var(--ink-2);
+  font-style: italic;
+}
+/* The one place a fixed-width font earns its keep: aligning characters in a
+   code sample is the whole point, so this stays off Outfit. */
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  padding: 0.1em 0.35em;
+  border-radius: var(--r-sm);
+  background: var(--wash);
+}
+.prose hr { border: none; border-top: 1px solid var(--rule); margin: 2.4rem 0; }
+.prose strong { font-weight: 600; }
+
+.article__tags {
+  margin-top: 2.6rem;
+  padding-top: 1.2rem;
+  font-size: var(--t-small);
+  color: var(--ink-3);
+}
+

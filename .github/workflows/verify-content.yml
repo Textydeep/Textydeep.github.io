@@ -1,0 +1,36 @@
+name: Verify content
+
+# The phone app rebuilds content/index.json itself and pushes it in the same
+# commit as the files it derives from. This job only checks that the two agree.
+# It never commits anything. The one job that does commit is refresh-seo.yml,
+# and it writes only files the app never touches.
+
+on:
+  push:
+    paths:
+      - "content/**"
+      - "tools/**"
+      - "index.html"
+      - "robots.txt"
+      - "sitemap.xml"
+      - ".github/workflows/verify-content.yml"
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the index matches the content files
+        run: python3 tools/rebuild_index.py --check
+
+      # On a push, refresh-seo.yml rewrites these files itself, so checking
+      # them here would only race it. A pull request or a manual run checks.
+      - name: Check the page still says who you are
+        if: github.event_name != 'push'
+        run: python3 tools/build_seo.py --check
+
+      - name: Check every referenced file exists
+        run: python3 tools/check_media.py

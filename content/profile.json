@@ -1,0 +1,40 @@
+{
+  "name": "Deepayan Banik",
+  "tagline": "Computational physicist et. al.",
+  "seoDescription": "Deepayan Banik, computational physicist at the University of Toronto. Stellar and exoplanetary fluid dynamics, asteroids, and everything else.",
+  "jobTitle": "Exoplanets and fluids",
+  "affiliation": "University of California Santa Cruz",
+  "siteUrl": "https://textydeep.github.io",
+  "intro": "I am a **computational physicist** currently working on **stellar rotation** and **exoplanetary atmospheric dynamics**. I am about to graduate with my **PhD** from the Department of Physics at the **University of Toronto** in July 2026.\n\nMy main interest is dynamical phenomena, specifically **fluid/continuum dynamics**. My PhD research has focused on **geophysical and astrophysical** applications — I studied planetary to stellar scale flows using primarily **theoretical and computational methods**, and occasionally observational tools through collaborations. Previously, I have also worked on non-Newtonian rheology **granular flows on asteroids**, and am trained in **Aerospace Engineering**.\n\nI appreciate how **mathematical models** enable fundamental understanding of complex natural phenomena. This is the goal that has driven my **8+ years** of research experience. I am also interested in **agentic AI** and the ways in which it can be used to accelerate scientific discovery, and have worked on designing tests for **LLM evaluation** in the field of physics.\n\nI play the **Violin** and 3 Indian musical instruments, namely the **Sitar**, the **Tabla**, and the **Bamboo Flute**. I love biking, running, traveling, and gardening, and am an *amateur mind reader*.",
+  "photo": "/media/profile/me/96639777.webp",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:deepayan.banik@mail.utoronto.ca"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Textydeep"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/textydeep"
+    },
+    {
+      "label": "CV",
+      "url": "/CV_DB.pdf"
+    },
+    {
+      "label": "Résumé",
+      "url": "/Resume_DB.pdf"
+    }
+  ],
+  "showAreas": [
+    "academia",
+    "music",
+    "physical",
+    "travel",
+    "mindfulness",
+    "blogging"
+  ]
+}

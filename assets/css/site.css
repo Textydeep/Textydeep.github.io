@@ -1,0 +1,134 @@
+/* The shell: a sidebar holding the whole tree, and a reading pane beside it.
+   The landing page has neither — it takes the full width. */
+
+.shell {
+  flex: 1;
+  display: grid;
+  grid-template-columns: var(--sidebar) minmax(0, 1fr);
+  align-items: start;
+}
+
+/* Nothing here scrolls on its own. The page is as tall as it is and the window
+   takes care of it. */
+.stage { min-width: 0; }
+
+/* The front door takes the width, and the sidebar stays out of it. */
+body.is-home .shell { display: block; }
+body.is-home .sidebar { display: none; }
+body.is-home .crumbs { visibility: hidden; }
+body.is-home .tool--index { display: none; }
+
+/* ---------- the sidebar --------------------------------------------------- */
+
+/* Sticky, so it stays beside you as the page scrolls without being a scroll
+   box of its own. Its own overflow only matters if the index outgrows the
+   window. */
+.sidebar {
+  position: sticky;
+  top: var(--topbar, 3.2rem);
+  align-self: start;
+  max-height: calc(100dvh - var(--topbar, 3.2rem));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-right: 1px solid var(--rule);
+  background: var(--paper-2);
+  padding: 1.4rem 0 3rem;
+}
+
+.sidebar__group { margin-bottom: 1.6rem; }
+
+.sidebar__label {
+  padding: 0 1.25rem 0.5rem;
+  font-size: var(--t-label);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.sidebar ul { list-style: none; }
+
+.sidebar__link {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.3rem 1.25rem 0.3rem calc(1.25rem + var(--depth, 0) * 0.85rem);
+  font-size: var(--t-small);
+  line-height: 1.35;
+  color: var(--ink-2);
+  border-left: 2px solid transparent;
+  transition: color var(--quick) var(--ease), background var(--quick) var(--ease);
+}
+.sidebar__link:hover { color: var(--ink); background: var(--wash); }
+/* The route you came down stays at full strength; the rest sits back. */
+.sidebar__link.is-on-route { color: var(--ink); }
+
+/* An area reads as a heading; everything under it is quieter. */
+.sidebar__link--area {
+  font-size: var(--t-body);
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
+}
+/* Air above each area, so the open tree reads as groups. */
+.sidebar__group > ul > li + li { margin-top: 0.7rem; }
+
+.sidebar__link.is-current {
+  color: var(--accent);
+  font-weight: 600;
+  border-left-color: var(--accent);
+  background: var(--wash);
+}
+
+/* Every branch is open, always: the whole site is in view at once. A thin
+   line down each level is what keeps that many entries scannable. */
+.sidebar__children {
+  position: relative;
+}
+.sidebar__children::before {
+  content: "";
+  position: absolute;
+  top: 0.2rem;
+  bottom: 0.2rem;
+  left: calc(1.25rem + var(--depth, 0) * 0.85rem + 0.2rem);
+  border-left: 1px solid var(--rule);
+  pointer-events: none;
+}
+
+/* ---------- narrow screens ------------------------------------------------ */
+/* No room for a column beside the reading pane, so it slides in instead, and
+   sits below the top bar so the way out is never covered. */
+
+@media (max-width: 60rem) {
+  .shell { grid-template-columns: minmax(0, 1fr); position: relative; }
+  .sidebar {
+    position: fixed;
+    top: var(--topbar, 3.2rem);
+    bottom: 0;
+    left: 0;
+    max-height: none;
+    /* The column's own alignment must not carry over: on a fixed box it
+       would size the panel to its content, and with every branch open that
+       is taller than the window, so it would slip up under the top bar. */
+    align-self: auto;
+    z-index: 6;
+    width: min(21rem, 86vw);
+    border-right: 1px solid var(--rule);
+    transform: translateX(-101%);
+    visibility: hidden;
+    transition: transform var(--slow) var(--ease),
+      visibility 0s linear var(--slow);
+    box-shadow: var(--shadow);
+  }
+  body.is-index-open .sidebar {
+    transform: none;
+    visibility: visible;
+    transition: transform var(--slow) var(--ease), visibility 0s;
+  }
+  body.is-index-open { overflow: hidden; }
+}
+
+@media (min-width: 60.01rem) {
+  .tool--index { display: none; }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "physical",
+  "title": "Physical Activities",
+  "blurb": "Biking, running, and other reasons to stay outside",
+  "links": [
+    "running",
+    "cycling"
+  ],
+  "posts": [],
+  "order": 2,
+  "pinnedPosts": [],
+  "pinnedLinks": [],
+  "images": [
+    {
+      "src": "/media/categories/physical/00.webp",
+      "thumb": "/media/categories/physical/00.thumb.webp",
+      "w": 677,
+      "h": 677,
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQABAAA4BaJZwAD4qRbUYDL92s6gAA/vi2cDO30/ds7oqnFaC1d3mIsa8Xw+ZzQBWzJII4V6JPUAxOiT/DBNWicC/K2+0dP3DubAAsFzXv7biTjAKs/4dcr3o0YAAA",
+      "alt": "Cartoon of Deepayan in a headband beside a fat-tyre bike: Adventure-Payan",
+      "caption": ""
+    },
+    {
+      "src": "/media/categories/physical/02.webp",
+      "thumb": "/media/categories/physical/02.thumb.webp",
+      "w": 1600,
+      "h": 1600,
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAQCdASoQABAAA4BaJYwCdADiS8w6AAD+jrFVjO16dzkd699+ZfOsOLKy/pNGaMYInfJVyXgtFN4jXATrc+mye4ukcpsmhQrC8+wx+nGnXQxBBzhfFFJ+hxfvnkTaTM5KpunXAAA=",
+      "alt": "Deepayan surfing a breaking wave",
+      "caption": ""
+    },
+    {
+      "src": "/media/categories/physical/03.webp",
+      "thumb": "/media/categories/physical/03.thumb.webp",
+      "w": 1600,
+      "h": 1600,
+      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQABAAA4BaJZQAArCkbb2wAAD+55RBi/mHTwf2VVkJrKPkKx0KqdaGT4ZdzIvKeCKocsOZz6fVe9tbvf7sTSMjCCJOMVYVV7PrekaVFWhQAA==",
+      "alt": "Deepayan cycling along a lakeside path",
+      "caption": ""
+    },
+    {
+      "src": "/media/categories/physical/01.webp",
+      "thumb": "/media/categories/physical/01.thumb.webp",
+      "w": 1600,
+      "h": 1600,
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwAgCdASoQABAAA4BaJYwCsBHAH/My/8WlAN3HsAAAzje4AiFlyeKbjsxExaMuYDbr0gIeeP1PA7xjR2ZO02P0Ti00AxTrrvS4QLa6Jj1LSrpMOX2J1f7lXUTvlmlCSlu0UwDpcNPRcQaUnUAAAA==",
+      "alt": "Deepayan with a race number at a night trail race",
+      "caption": ""
+    }
+  ],
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-12-07T17:21:00Z"
+}

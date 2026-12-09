@@ -1,0 +1,28 @@
+{
+  "id": "mindfulness",
+  "title": "Mindfulness",
+  "blurb": "Sitting still, growing things, and reading slowly",
+  "links": [
+    "meditation",
+    "gardening",
+    "reading",
+    "mind-reading"
+  ],
+  "posts": [],
+  "order": 4,
+  "pinnedPosts": [],
+  "pinnedLinks": [],
+  "images": [
+    {
+      "src": "/media/categories/mindfulness/01.webp",
+      "thumb": "/media/categories/mindfulness/01.thumb.webp",
+      "w": 778,
+      "h": 778,
+      "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQABAAA4BaJZwC7AELS5kBiAAA/vgZ5RrpLstOvvEl/Ov/2NaNgaKZLox4ix2UhApvUJaeLc3Vc8n9aLavt4AA",
+      "alt": "Cartoon of Deepayan hugging an armful of potted plants: Mother-Payan",
+      "caption": ""
+    }
+  ],
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-12-04T13:06:36Z"
+}

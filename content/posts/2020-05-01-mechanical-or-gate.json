@@ -1,0 +1,32 @@
+{
+  "id": "2020-05-01-mechanical-or-gate",
+  "title": "A logic gate with no electricity in it",
+  "subtitle": "Bistable arches, and computation you can hold",
+  "date": "2020-05-01",
+  "place": null,
+  "categories": [
+    "btech-iiest",
+    "ai-and-computing",
+    "publications"
+  ],
+  "tags": [
+    "mechanisms",
+    "MEMS",
+    "bistable"
+  ],
+  "body": "Before the physics, there was this: an OR gate built out of compliant pinned-pinned bistable arches.\n\nAn arch that snaps between two stable shapes is a bit. Couple a few of them and you have a gate that computes with geometry alone, no power supply involved. The intended use is MEMS-scale, where passive logic is genuinely worth having.\n\nIt remains the only paper I have written where you can pick up the result and press it with a finger.\n\n*With S Palathingal, G K Ananthasuresh and A Ghosh. Mechanism and Machine Science, 2020.*",
+  "media": [
+    {
+      "src": "/media/posts/2020-05-01-mechanical-or-gate/01.jpg",
+      "thumb": "/media/posts/2020-05-01-mechanical-or-gate/01.thumb.jpg",
+      "w": 1264,
+      "h": 429,
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAABQAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgABQAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8AxBLcf2o371seeeMn+99aWGa5OpY81sed0yf731pg/wCQm/8A13P/AKFSw/8AIS/7bf8As1AH/9k=",
+      "alt": "Two photographs of fabricated bistable arch mechanisms",
+      "caption": "The fabricated arches, in both stable states"
+    }
+  ],
+  "order": 0,
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-08-24T09:00:00Z"
+}

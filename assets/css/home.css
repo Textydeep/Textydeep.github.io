@@ -1,0 +1,554 @@
+/* The landing page: a long scroll of stacked sections, each saying one thing
+   and showing one picture. No sidebar — this is the front door. */
+
+.home {
+  /* The chart's six colours, one for each area by its place in the list.
+     Soft ones, and the one place on the site with more than the accent: six
+     areas need six colours to be told apart. The same six answer the pointer
+     on an area's panel and on a post, which is how the chart is read. They
+     were checked to stay apart for colour-blind readers. */
+  --series-1: #7fb0f2;
+  --series-2: #f7a27a;
+  --series-3: #5ecbb6;
+  --series-4: #f5cf5e;
+  --series-5: #f09ac6;
+  --series-6: #a5d46c;
+  padding: 0 0 5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* ---------- the opening --------------------------------------------------- */
+
+/* Two parts. First a full-width band of sky that holds the picture and the
+   headline; then the introduction itself, beneath it, as plain text on the
+   page. Long text is kept off the picture so both stay easy to look at. */
+.opening__sky {
+  padding: clamp(2.4rem, 6vh, 4.5rem) clamp(1.3rem, 5vw, 2.5rem) clamp(2.4rem, 6vh, 4rem);
+  /* Jupiter's south pole fills the band, seen from above by the Juno
+     spacecraft and turning slowly about the pole. White words sit on it. The
+     same in the light theme and the dark one, so the introduction stands
+     apart whichever is showing. Literals, because it must not follow the
+     theme. */
+  --ink: #FFFFFF;
+  --ink-2: rgba(255, 255, 255, 0.88);
+  --ink-3: rgba(255, 255, 255, 0.7);
+  --rule: rgba(255, 255, 255, 0.28);
+  --accent: #B8A1FF;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: #04060B;
+  color: var(--ink);
+  text-align: center;
+}
+/* The planet: a square picture cut to a disc, wider than the band so the
+   storms at the pole fill it. */
+.opening__sky::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  left: 50%;
+  top: 50%;
+  width: max(118vw, 1250px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #1B2A3F url("../img/jupiter-south-pole-1800.webp") center / cover no-repeat;
+  transform: translate(-50%, -50%);
+  animation: opening-turn 420s linear infinite;
+  will-change: transform;
+}
+/* A veil over the planet, darker toward the edges, so the words stay easy to
+   read wherever the bright clouds happen to be. */
+.opening__sky::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at center, rgba(4, 6, 11, 0.3) 0%, rgba(4, 6, 11, 0.62) 100%);
+}
+@keyframes opening-turn {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+.opening__headline,
+.opening__who { text-shadow: 0 2px 18px rgba(0, 0, 0, 0.65); }
+@media (prefers-reduced-motion: reduce) {
+  .opening__sky::before { animation: none; }
+}
+@media (max-width: 40rem) {
+  .opening__sky::before { background-image: url("../img/jupiter-south-pole-1000.webp"); }
+}
+/* Who took the picture. */
+.opening__credit {
+  margin: clamp(1.4rem, 4vh, 2.4rem) auto 0;
+  max-width: 68rem;
+  padding: 0 clamp(0rem, 3vw, 2.5rem);
+  text-align: right;
+  font-size: var(--t-label);
+  color: var(--ink-3);
+}
+
+/* The picture to the left of the headline, the pair as wide as the area
+   panels below, so the page keeps one edge from top to bottom. */
+.opening__top {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0 clamp(0rem, 3vw, 2.5rem);
+  display: flex;
+  align-items: center;
+  gap: clamp(1.6rem, 4vw, 3.5rem);
+  text-align: left;
+}
+.opening__words { flex: 1 1 auto; min-width: 0; }
+
+.opening__photo {
+  flex: 0 0 auto;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.85), 0 18px 50px rgba(0, 0, 0, 0.5);
+  width: clamp(160px, 26vw, 340px);
+  height: clamp(160px, 26vw, 340px);
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+}
+
+.opening__headline {
+  font-size: var(--t-display);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+/* A whole sentence rather than a clause: set at a smaller size, or it would
+   fill the window. */
+.opening__headline--long {
+  font-size: clamp(1.7rem, 1.1rem + 2.1vw, 2.8rem);
+  font-weight: 650;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.opening__who {
+  margin-top: 1.2rem;
+  font-size: var(--t-body);
+  color: var(--ink-2);
+}
+
+/* On a phone there is no room beside the picture, so the row stacks. */
+@media (max-width: 40rem) {
+  .opening__top { flex-direction: column; align-items: flex-start; }
+}
+
+/* As wide as the area panels below it, so the page keeps one edge. */
+.opening__intro {
+  /* On the same edges as the strips and panels below. */
+  width: 100%;
+  max-width: calc(68rem + 2 * clamp(1rem, 3vw, 1.5rem));
+  margin: clamp(1.6rem, 4vh, 2.6rem) auto 0;
+  padding: 0 clamp(1rem, 3vw, 1.5rem);
+  text-align: left;
+  /* A little above the body size: this is the page's main piece of reading. */
+  font-size: 1.15rem;
+  line-height: 1.62;
+  color: var(--ink-2);
+}
+/* The gap is padding under each paragraph, kept inside it. A margin would
+   spill into the top of the second column and push its first line down. */
+.opening__intro p { padding-bottom: 0.9rem; }
+.opening__intro p:last-child { padding-bottom: 0; }
+/* Two columns once there is room, which brings the line back to a length
+   that is comfortable to read. A paragraph is never split across them. */
+@media (min-width: 60.01rem) {
+  .opening__intro {
+    columns: 2;
+    column-gap: clamp(2rem, 4vw, 3.5rem);
+  }
+  .opening__intro p { break-inside: avoid; }
+}
+/* The words picked out in the profile: full ink against the quieter text. */
+.opening__intro strong { font-weight: 600; color: var(--ink); }
+.opening__intro em { color: var(--accent); }
+
+
+/* ---------- the strips that name each part ---------------------------------- */
+
+/* A line of heavy type on the same edges as the panels beneath it, so each
+   part of the page starts with its name. No rule: the size does the work. */
+.strip {
+  width: 100%;
+  max-width: calc(68rem + 2 * clamp(1rem, 3vw, 1.5rem));
+  margin: clamp(1.6rem, 4vh, 2.8rem) auto clamp(0.2rem, 1vh, 0.6rem);
+  padding: 0 clamp(1rem, 3vw, 1.5rem);
+  font-size: clamp(2rem, 1.2rem + 3.2vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+/* ---------- one section per area ------------------------------------------ */
+
+/* The stack of panels, each one a gap apart. The gutter that keeps them inset
+   lives here now, not on .home, so the opening above can run full width. */
+#areas {
+  max-width: calc(68rem + 2 * clamp(1rem, 3vw, 1.5rem));
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 3vw, 1.5rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+/* Two to a row once there is room: the same six panels in half the height,
+   with the dark ones falling as a chequerboard (see home.js). */
+@media (min-width: 60.01rem) {
+  #areas { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+/* Just a spacer now — the panel underneath it carries the colour, the shape
+   and the click. */
+.area {
+  width: 100%;
+  display: flex;
+}
+
+/* Every other block is inverted against the page. The tokens are re-pointed
+   rather than each rule being restated, so anything added inside a block later
+   inherits the right colours without knowing which ground it is on.
+
+   Literals, not theme tokens: the point is to be the opposite of the page, so
+   following the page would cancel the effect out. */
+.area--dark .area__inner {
+  --ink: #FFFFFF;
+  --ink-2: #C9CBD0;
+  --ink-3: #9A9DA5;
+  --rule: #35373D;
+  --rule-strong: #55585F;
+  --wash: #232529;
+  background: #17181B;
+  color: var(--ink);
+}
+
+/* On a dark page the inverted block is the light one. */
+:root[data-theme="dark"] .area--dark .area__inner {
+  --ink: #17181B;
+  --ink-2: #4A4C52;
+  --ink-3: #75787F;
+  --rule: #DEDFE2;
+  --rule-strong: #B4B6BB;
+  --wash: #F2F2F4;
+  background: #FFFFFF;
+}
+
+/* The panel: it carries the shape and the click — the block around it is only
+   there to hold its width and its gap from the next one. No fill by default:
+   a light panel sits close enough to the page colour, in either theme, that
+   painting it would add nothing. Only the inverted one below is meant to
+   stand apart, so only it paints a background of its own. */
+.area__inner {
+  /* Fills its cell, so two panels in a row end level with each other. */
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: clamp(1.3rem, 2.4vw, 2rem);
+  border-radius: var(--r-lg);
+  cursor: pointer;
+}
+/* Side by side only once there's a picture to sit beside — an area with none
+   of its own yet runs text-only rather than leaving an empty column. */
+.area__inner--media {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(1.2rem, 2.4vw, 2rem);
+  align-items: center;
+}
+/* The picture leads on every other panel, and the wider column goes with the
+   words either way, so the pictures all come out the same size. */
+.area:nth-child(even) .area__inner--media {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+}
+/* Alternating, so the eye has somewhere new to go down the page. The two
+   columns are equal, so the picture is the same size on either side. */
+.area:nth-child(even) .area__inner--media > .area__words { order: 2; }
+
+.area__words { max-width: var(--measure); }
+
+.area__name a {
+  color: inherit;
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0 1px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  transition: background-size var(--quick) var(--ease);
+}
+.area:hover .area__name a { background-size: 100% 1px; }
+
+.area__name {
+  /* Sized for half the page's width, not all of it. */
+  font-size: clamp(1.7rem, 1.1rem + 1.7vw, 2.5rem);
+  font-weight: 650;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+/* Under the pointer the name and the numeral take the area's chart colour;
+   the panel itself does not change. On a dark ground that is the soft colour
+   as drawn. On a light ground it is the same colour deepened, because a pale
+   colour on white cannot be read. */
+.area { --hl-text: color-mix(in oklab, var(--hl) 62%, #17181B); }
+.area--dark,
+:root[data-theme="dark"] .area { --hl-text: var(--hl); }
+:root[data-theme="dark"] .area--dark { --hl-text: color-mix(in oklab, var(--hl) 62%, #17181B); }
+.area__name { transition: color var(--quick) var(--ease); }
+.area:hover .area__name,
+.area:hover .area__no { color: var(--hl-text); }
+
+/* Which area this is, counted: a big solid numeral in the block's own text
+   colour, so it follows whichever ground the block is on. */
+.area__no {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: clamp(2.4rem, 1.6rem + 2.4vw, 3.6rem);
+  font-weight: 700;
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  transition: color var(--quick) var(--ease);
+}
+
+.area__blurb {
+  margin-top: 0.6rem;
+  font-size: var(--t-body);
+  line-height: 1.45;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+.area__within {
+  margin-top: 0.8rem;
+  font-size: var(--t-small);
+  color: var(--ink-3);
+  line-height: 1.5;
+}
+
+.area__shot {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: var(--r-md);
+  background: var(--wash);
+}
+/* One picture, held still. An area with several shows only its first here;
+   the rest wait on the area's own page, in the carousel. */
+.area__shot img {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform var(--slow) var(--ease);
+}
+.area:hover .area__shot img { transform: scale(1.02); }
+
+/* ---------- the pie: posts in each area -------------------------------------
+   Only the drawing: no numbers and no key. Pointing at a slice names it and
+   gives its count; pointing at an area or a post lights its slice. */
+
+.pie {
+  width: 100%;
+  max-width: calc(68rem + 2 * clamp(1rem, 3vw, 1.5rem));
+  margin: clamp(0.6rem, 2vh, 1.2rem) auto clamp(1rem, 3vh, 1.8rem);
+  padding: 0 clamp(1rem, 3vw, 1.5rem);
+  display: flex;
+  justify-content: center;
+}
+
+.pie__plot {
+  position: relative;
+  flex: 0 0 auto;
+  width: clamp(14rem, 30vw, 21rem);
+}
+.pie__plot svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+/* A firm line of the page's own colour between slices keeps neighbours apart
+   without relying on their colours differing. */
+.pie__slice {
+  stroke: var(--paper);
+  stroke-width: 5px;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+  cursor: pointer;
+  transition: opacity var(--quick) var(--ease);
+}
+.pie__slice--1 { fill: var(--series-1); }
+.pie__slice--2 { fill: var(--series-2); }
+.pie__slice--3 { fill: var(--series-3); }
+.pie__slice--4 { fill: var(--series-4); }
+.pie__slice--5 { fill: var(--series-5); }
+.pie__slice--6 { fill: var(--series-6); }
+
+/* One slice brought forward sets the others back. */
+.pie.is-focused .pie__slice:not(.is-on) { opacity: 0.3; }
+
+.pie__tip {
+  position: absolute;
+  z-index: 2;
+  transform: translate(-50%, calc(-100% - 12px));
+  padding: 0.35rem 0.6rem;
+  border-radius: var(--r-sm);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--t-small);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* ---------- thanks ---------------------------------------------------------
+   Under the area panels: who drew them, set large enough to be read as a
+   statement and not as small print, with the way to her work beside it. */
+.thanks {
+  max-width: calc(68rem + 2 * clamp(1rem, 3vw, 1.5rem));
+  margin: clamp(1.4rem, 4vh, 2.2rem) auto 0;
+  padding: 0 clamp(1rem, 3vw, 1.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem 1.1rem;
+  text-align: center;
+}
+.thanks__words {
+  font-size: var(--t-lead);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  text-align: left;
+}
+/* Two lines, the second stepped in from the first. */
+.thanks__line { display: block; }
+.thanks__line--second { padding-left: clamp(1.5rem, 6vw, 4.5rem); }
+/* The Tamil word, and the English one that takes its place under the
+   pointer. Only one is ever drawn. */
+.thanks__word { font-weight: 700; cursor: default; border-radius: var(--r-sm); }
+.thanks__word-en { display: none; }
+.thanks__word:hover .thanks__word-ta,
+.thanks__word:focus .thanks__word-ta { display: none; }
+.thanks__word:hover .thanks__word-en,
+.thanks__word:focus .thanks__word-en { display: inline; }
+.thanks__words strong { font-weight: 700; color: var(--accent); }
+.thanks__link {
+  flex: none;
+  padding: 0.5rem 1.05rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--paper);
+  font-size: var(--t-small);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background var(--quick) var(--ease);
+}
+.thanks__link:hover { background: var(--ink); }
+
+/* A quarter of an inch more between the page's main parts: the bio, the
+   areas, the posts, and the links at the foot. */
+.home > .strip { margin-top: calc(clamp(1.6rem, 4vh, 2.8rem) + 0.25in); }
+.home > .elsewhere { margin-top: 0.25in; }
+
+/* ---------- lately, and the links ----------------------------------------- */
+
+/* The same edges as the area panels above, and the same arrangement: two to
+   a row once there is room. */
+.lately__inner {
+  max-width: calc(68rem + 2 * clamp(1rem, 3vw, 1.5rem));
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 3vw, 1.5rem) clamp(1rem, 3vh, 2rem);
+}
+.lately .posts { gap: 1rem; }
+/* Each row fills its cell, so two in a row end level with each other. */
+.lately .posts > li { display: flex; }
+.lately .posts > li.peek-card { display: block; border-radius: var(--r-lg); filter: none; }
+.lately .post-row { border-radius: var(--r-lg); }
+.lately .row__shot { width: 8rem; height: 8rem; }
+@media (min-width: 60.01rem) {
+  .lately .posts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  /* Striped by position, two to a row, would shade a whole column alike; a
+     chequerboard keeps neighbours apart both across and down. */
+  .lately .posts > li.peek-card:nth-child(4n + 1),
+  .lately .posts > li.peek-card:nth-child(4n + 4) { background: var(--card-a); }
+  .lately .posts > li.peek-card:nth-child(4n + 2),
+  .lately .posts > li.peek-card:nth-child(4n + 3) { background: var(--card-b); }
+}
+/* Under the pointer a post's title takes the colour of the area it belongs
+   to (see home.js for a post that belongs to several). The card itself does
+   not change. */
+.lately .posts > li .post-row { --hl-text: color-mix(in oklab, var(--hl, var(--ink)) 62%, #17181B); }
+:root[data-theme="dark"] .lately .posts > li .post-row { --hl-text: var(--hl, var(--ink)); }
+.lately .posts > li .post-row:hover { filter: none; }
+.lately .posts > li .post-row:hover .post-row__title,
+.lately .posts > li .post-row:focus-visible .post-row__title { color: var(--hl-text); }
+.lately__inner > .label { display: block; padding-bottom: 0.7rem; }
+
+/* Under the posts: more of them here, or all of them in Latest. */
+.lately__more {
+  margin-top: 1.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+}
+.lately__button {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--t-body);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background var(--quick) var(--ease), color var(--quick) var(--ease),
+    border-color var(--quick) var(--ease);
+}
+.lately__button[hidden] { display: none; }
+.lately__button:hover { background: var(--accent); border-color: var(--accent); }
+.lately__button--quiet {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--rule-strong);
+}
+.lately__button--quiet:hover {
+  background: transparent;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.elsewhere {
+  max-width: calc(68rem + 2 * clamp(1rem, 3vw, 1.5rem));
+  margin: 0 auto;
+  padding: 1.6rem clamp(1.3rem, 4vw, 2.2rem) 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.6rem;
+}
+.elsewhere a {
+  font-size: var(--t-small);
+  color: var(--ink-3);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color var(--quick) var(--ease), border-color var(--quick) var(--ease);
+}
+.elsewhere a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+@media (max-width: 48rem) {
+  .area__inner--media,
+  .area:nth-child(even) .area__inner--media { grid-template-columns: minmax(0, 1fr); }
+  .area:nth-child(even) .area__inner--media > .area__words { order: 0; }
+  .opening__intro { text-align: left; }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2025-05-20-meridional-circulation-molecular-weighted",
+  "title": "What composition does to circulation",
+  "subtitle": "Molecular weight gradients, and the abundances just below the convective zone",
+  "date": "2025-05-20",
+  "place": null,
+  "categories": [
+    "stars",
+    "publications"
+  ],
+  "tags": [
+    "stars",
+    "ApJ",
+    "solar physics"
+  ],
+  "body": "Stellar evolution codes like MESA treat a star as a rigidly rotating one-dimensional object. It is a useful approximation. However, real stellar interiors rotate differentially and carry a slow overturning flow called meridional circulation.\n\nThe first paper in this line found analytical solutions for time-dependent internal rotation profiles in Sun-like stars, borrowing the idea of **downward control** from atmospheric physics.\n\n## What is new here?\n\nThis paper adds molecular weight gradients, which appear wherever chemical composition changes with depth. They turn out to feed back on the structure of the circulation itself as the problem becomes nonlinear. Two consequences that can actually be measured:\n\n- elemental abundances just below the solar convective zone shift\n- the long-term time evolution of the circulation changes shape\n\nThat connects interior fluid dynamics to spectroscopy and to helioseismic inferences, which is the whole reason to care.\n\n*With Kristen Menou and Evan Anders. The Astrophysical Journal, 2025.*",
+  "media": [
+    {
+      "src": "/media/posts/2025-05-20-meridional-circulation-molecular-weighted/01.jpg",
+      "thumb": "/media/posts/2025-05-20-meridional-circulation-molecular-weighted/01.thumb.jpg",
+      "w": 1581,
+      "h": 488,
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAABQAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgABQAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A37S1l/teOQSkBDLuHzHduzjOWI4+ldYiYUAk/WsC0/5CJ+r/ANa6JegqYxS2G3c//9k=",
+      "alt": "Diagram of solar differential rotation",
+      "caption": "Differential rotation: the Sun does not turn as a solid body"
+    },
+    {
+      "src": "/media/posts/2025-05-20-meridional-circulation-molecular-weighted/02.jpg",
+      "thumb": "/media/posts/2025-05-20-meridional-circulation-molecular-weighted/02.thumb.jpg",
+      "w": 1600,
+      "h": 477,
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAABAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgABAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A9HSLBky7H5+56c9KEjKH77H5u596lXq/+9Sf/Ff1qerKP//Z",
+      "alt": "Meridional circulation streamlines",
+      "caption": "The slow overturning flow the paper is about"
+    }
+  ],
+  "order": 0,
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-12-07T12:22:32Z"
+}

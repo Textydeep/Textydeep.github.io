@@ -1,0 +1,1674 @@
+{
+  "version": 1,
+  "profile": {
+    "name": "Deepayan Banik",
+    "tagline": "Computational physicist et. al.",
+    "seoDescription": "Deepayan Banik, computational physicist at the University of Toronto. Stellar and exoplanetary fluid dynamics, asteroids, and everything else.",
+    "jobTitle": "Exoplanets and fluids",
+    "affiliation": "University of California Santa Cruz",
+    "siteUrl": "https://textydeep.github.io",
+    "intro": "I am a **computational physicist** currently working on **stellar rotation** and **exoplanetary atmospheric dynamics**. I am about to graduate with my **PhD** from the Department of Physics at the **University of Toronto** in July 2026.\n\nMy main interest is dynamical phenomena, specifically **fluid/continuum dynamics**. My PhD research has focused on **geophysical and astrophysical** applications — I studied planetary to stellar scale flows using primarily **theoretical and computational methods**, and occasionally observational tools through collaborations. Previously, I have also worked on non-Newtonian rheology **granular flows on asteroids**, and am trained in **Aerospace Engineering**.\n\nI appreciate how **mathematical models** enable fundamental understanding of complex natural phenomena. This is the goal that has driven my **8+ years** of research experience. I am also interested in **agentic AI** and the ways in which it can be used to accelerate scientific discovery, and have worked on designing tests for **LLM evaluation** in the field of physics.\n\nI play the **Violin** and 3 Indian musical instruments, namely the **Sitar**, the **Tabla**, and the **Bamboo Flute**. I love biking, running, traveling, and gardening, and am an *amateur mind reader*.",
+    "photo": "/media/profile/me/96639777.webp",
+    "links": [
+      {
+        "label": "Email",
+        "url": "mailto:deepayan.banik@mail.utoronto.ca"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Textydeep"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/textydeep"
+      },
+      {
+        "label": "CV",
+        "url": "/CV_DB.pdf"
+      },
+      {
+        "label": "Résumé",
+        "url": "/Resume_DB.pdf"
+      }
+    ],
+    "showAreas": [
+      "academia",
+      "music",
+      "physical",
+      "travel",
+      "mindfulness",
+      "blogging"
+    ]
+  },
+  "roots": [
+    "academia",
+    "music",
+    "physical",
+    "travel",
+    "mindfulness",
+    "blogging"
+  ],
+  "categories": {
+    "academia": {
+      "id": "academia",
+      "title": "Academia",
+      "blurb": "From Aerospace Engineering to Astrophysics - classical and continuum mechanics",
+      "links": [
+        "education",
+        "research",
+        "teaching",
+        "publications",
+        "conferences",
+        "collaborators"
+      ],
+      "posts": [],
+      "order": 0,
+      "pinnedPosts": [],
+      "pinnedLinks": [
+        "education"
+      ],
+      "images": [
+        {
+          "src": "/media/categories/academia/01.webp",
+          "thumb": "/media/categories/academia/01.thumb.webp",
+          "w": 512,
+          "h": 512,
+          "lqip": "data:image/webp;base64,UklGRoICAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgglAAAAPACAJ0BKhAAEAADgFolAFh2xXLzZvgP1AOmuLRjzxEYAP7uZjd3/RCClwX/qxjDNecjICQZ3X/VmZKBXCO+K/7Jnx0ZJ1Nx/QH8JlzqSyylVtmRtxz2ste81aU6gxZE+YT9L/k/R0MXnloRtDutdNMLhvryR9q2ub3wq4xqx2GgEkP0kL/rioTtFYTMdGxdlfylgAA=",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/academia/02.webp",
+          "thumb": "/media/categories/academia/02.thumb.webp",
+          "w": 1377,
+          "h": 1377,
+          "lqip": "data:image/webp;base64,UklGRmgCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggegAAALACAJ0BKhAAEAADgFoloAJ0B/wi3jK8f/WQeOn7AAD+fkq3XjgmhjEAf0OSKB3LqsH5Sk+m9Ej+EfxWTX+1/YXz9+zNLSKjoMFXuYl+vcCao2vXBd7iN4WyQLG3zdH65si9dEIg9rswc+wuwCvDSTwiHazxebImeQAA",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/academia/03.webp",
+          "thumb": "/media/categories/academia/03.thumb.webp",
+          "w": 1200,
+          "h": 1200,
+          "lqip": "data:image/webp;base64,UklGRoQCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgglgAAANACAJ0BKhAAEAADgFolkAJ0Biqf0k7c0hhGfiFdGlAA/tz70kGsMkPWFhUph8tk7Q/2Sa+b2x+jBolc7Z4vFgYFwXy8SvDWjJ/TJ2Ijj9gNQJux+ZRrsUocyQxignh2mt9u5Fug0gmRRqLo3j12G2oS/qxI+N2VW3Ase8dH9LG6Tg7xKPtwyozaop3UXdu7GuBZHKyAAA==",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T12:23:23Z",
+      "linkedFrom": []
+    },
+    "ai-and-computing": {
+      "id": "ai-and-computing",
+      "title": "AI and Computing",
+      "blurb": "Symbolic regression, physics benchmarks, and agentic coding",
+      "links": [],
+      "posts": [
+        "2026-06-15-symbolic-regression-dispersion",
+        "2025-01-23-humanitys-last-exam",
+        "2023-08-22-the-discrete-element-method",
+        "2020-05-01-mechanical-or-gate"
+      ],
+      "order": 3,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/ai-and-computing/01.webp",
+          "thumb": "/media/categories/ai-and-computing/01.thumb.webp",
+          "w": 1536,
+          "h": 1536,
+          "lqip": "data:image/webp;base64,UklGRlwCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggbgAAABACAJ0BKhAAEAADgFolsALsBivu7B7oSEAA/viKeUQR9xrLypz6XEZeUzVLHDKUghFG1iF7ZSI67/nFzu0qHwKcilFDW8U1nOPuIP75kQs0ggDCZvQGxtCyL7f5OO2qFCSn2ovjftm45MZaHwAA",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T10:27:46Z",
+      "linkedFrom": [
+        "research"
+      ]
+    },
+    "asteroids": {
+      "id": "asteroids",
+      "title": "Asteroids",
+      "blurb": "Granular flow and spin evolution on rubble piles",
+      "links": [],
+      "posts": [
+        "2023-08-22-the-discrete-element-method",
+        "2024-10-18-constitutive-laws",
+        "2023-06-05-granular-segregation-in-spiti",
+        "2022-09-15-regolith-flow-top-shaped-asteroids",
+        "2021-06-01-granular-flow-elliptical-body"
+      ],
+      "order": 2,
+      "pinnedPosts": [
+        "2023-08-22-the-discrete-element-method"
+      ],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T05:57:28Z",
+      "linkedFrom": [
+        "research"
+      ]
+    },
+    "bamboo-flute": {
+      "id": "bamboo-flute",
+      "title": "Bamboo Flute",
+      "blurb": "The bansuri, and the breath it asks for",
+      "links": [],
+      "posts": [],
+      "order": 2,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-09-13T17:12:45Z",
+      "linkedFrom": [
+        "indian-instruments"
+      ]
+    },
+    "blogging": {
+      "id": "blogging",
+      "title": "Blogging",
+      "blurb": "Writing things down to find out what I think",
+      "links": [
+        "essays",
+        "poems",
+        "notes"
+      ],
+      "posts": [],
+      "order": 5,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/blogging/01.webp",
+          "thumb": "/media/categories/blogging/01.thumb.webp",
+          "w": 1080,
+          "h": 1080,
+          "lqip": "data:image/webp;base64,UklGRoACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggkgAAAJACAJ0BKhAAEAADgFolsAJ0Bio3bXlnd1+8dnEgAP6IhFuiux1WJDy2eWDJvjeUPnZO7a9gBG5RWupDAKaUqUPAXFukEi5b/wFXpm8aTlt7fDAqE9Yq4o3IZ+tx+PLxcTL1vz1dudFeFyD4gLlmiXM1exH+BriS7lXIK9pXl36HymJN3TjMnS0CKYkx7QsqAAAA",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T12:14:25Z",
+      "linkedFrom": []
+    },
+    "btech-iiest": {
+      "id": "btech-iiest",
+      "title": "B.Tech, Aerospace Engineering, IIEST Shibpur",
+      "blurb": "Introduction to fluid mechanics and dynamics. 2014 to 2018.",
+      "links": [],
+      "posts": [
+        "2020-05-01-mechanical-or-gate"
+      ],
+      "order": 2,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-05T12:01:08Z",
+      "linkedFrom": [
+        "education"
+      ]
+    },
+    "cities": {
+      "id": "cities",
+      "title": "Cities",
+      "blurb": "Arriving somewhere dense and walking until it makes sense",
+      "links": [],
+      "posts": [
+        "2021-08-20-arriving-in-toronto"
+      ],
+      "order": 2,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-09-13T17:12:45Z",
+      "linkedFrom": [
+        "travel"
+      ]
+    },
+    "collaborators": {
+      "id": "collaborators",
+      "title": "Collaborators",
+      "blurb": "Advisors and co-authors, and inspirational runners",
+      "links": [],
+      "posts": [],
+      "order": 2,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/collaborators/01.webp",
+          "thumb": "/media/categories/collaborators/01.thumb.webp",
+          "w": 1512,
+          "h": 1512,
+          "lqip": "data:image/webp;base64,UklGRloCAABXRUJQVlA4WAoAAAAgAAAADgAADgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggbAAAANABAJ0BKg8ADwADgFolAAHyEgw1xBbwAM3zerFby647TfTNy7cQaooPDR/iwP7+bW3tZ7+xemhWp5lY7iQmTpfqHuuJd1fIKJV24wjLjGzuakdByUE9UYNr2/Rk0PjjH/8cUggMWnNpraAAAA==",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T12:28:29Z",
+      "linkedFrom": [
+        "academia"
+      ]
+    },
+    "conferences": {
+      "id": "conferences",
+      "title": "Conferences",
+      "blurb": "Invited and self-invited talks, summer schools and gala dinners",
+      "links": [],
+      "posts": [
+        "2024-03-20-on-eli-tziperman-s-noble-lectures",
+        "2022-08-20-fdse-2022-two-weeks-at-ecole-polytechnique"
+      ],
+      "order": 4,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/conferences/02.webp",
+          "thumb": "/media/categories/conferences/02.thumb.webp",
+          "w": 1200,
+          "h": 1200,
+          "lqip": "data:image/webp;base64,UklGRooCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggnAAAABACAJ0BKhAAEAADgFolsAJ0Bi18RFnX7QAA4f4cPkK1APnZx1mtFe96fvEzZ/8qFhZJ3lX4uPyxI86qx/D/9syUYEub86MNqSfh2msR37hojeiM2P2++SvwkzUoIMtUIu8bhn7Bw6mkwg4oiIyFm56LhR6IF5M69tqNR4xpA/P8yrZjOAJmbBm3U0n6bHePMItuIIx+IcTlByAAAA==",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/conferences/01.webp",
+          "thumb": "/media/categories/conferences/01.thumb.webp",
+          "w": 1600,
+          "h": 1600,
+          "lqip": "data:image/webp;base64,UklGRmICAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggdAAAAFACAJ0BKhAAEAADgFolAF2AxVDA7mjeQKe8AAD+Aa5tR8YNf0t+9jnPS5TPd/i1DGAQHcC/QNQth6aU19wnHPxwMA5cmZvswEvWqVbxrbGLmAv+AubM94Rg0x0vcU3ZBAtzP5jHuHPR6KpefQikHUoNgaAA",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T12:21:58Z",
+      "linkedFrom": [
+        "academia",
+        "travel"
+      ]
+    },
+    "cycling": {
+      "id": "cycling",
+      "title": "Cycling",
+      "blurb": "Long flat days and short steep ones,",
+      "links": [],
+      "posts": [
+        "2025-09-05-420-km-along-lake-erie"
+      ],
+      "order": 1,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/cycling/02.webp",
+          "thumb": "/media/categories/cycling/02.thumb.webp",
+          "w": 1512,
+          "h": 1512,
+          "lqip": "data:image/webp;base64,UklGRoICAABXRUJQVlA4WAoAAAAgAAAADgAADgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgglAAAAJACAJ0BKg8ADwADgFoljAJ0BpwWbnVtcQ5kUNoAAP7wZYQ7c5AWhSqOpehazZsoDBaU1ZGJz9jK8t51HckA2nkIgLW6D44RPulWWxN+yE8muTHVkEX547veYlW77dxQifYM4PxVwT6UepLgY4VKT4x6/s9Z8EbhNRTUvXL6ll7U/RneFgoxZog5rGN/jgCWx/l6HAA=",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/cycling/01.webp",
+          "thumb": "/media/categories/cycling/01.thumb.webp",
+          "w": 1512,
+          "h": 1512,
+          "lqip": "data:image/webp;base64,UklGRogCAABXRUJQVlA4WAoAAAAgAAAADgAADgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggmgAAAFACAJ0BKg8ADwADgFolAE6AxTHzuY5xkGnlQADOPdszNqEqdb394bEg6a7Ur5kpPd3N3SF/53/DWr/+TUZLeBhoZmovGn0M+m4Z25d8NJjrNsyAsgxxPi2uxW67M1+tbjOm1O4DmlyfCDoL6d8/J7RHT3up+FCQbslOcS3/D6pLfN8/iaO1VOcuuHwpXDEpMk/XxPvvIPgAAAA=",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T17:24:39Z",
+      "linkedFrom": [
+        "physical"
+      ]
+    },
+    "education": {
+      "id": "education",
+      "title": "Education",
+      "blurb": "Aerospace Engineering to Theoretical and Computational Physics, 2014 onward",
+      "links": [
+        "mtech-iitk",
+        "phd-toronto",
+        "btech-iiest"
+      ],
+      "posts": [],
+      "order": 0,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/education/01.webp",
+          "thumb": "/media/categories/education/01.thumb.webp",
+          "w": 612,
+          "h": 612,
+          "lqip": "data:image/webp;base64,UklGRlACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggYgAAADACAJ0BKhAAEAADgFolpAAvgD+AZafzl3AAAP7378bnhR0jKUMKaU91PceaLe6eIfWtv1uBiHdPhe/QXyNkqSKXogNO46FFkGzjSfHki3bvC+ezfRKzXsYgyRT9NPHaMAAA",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-05T17:29:51Z",
+      "linkedFrom": [
+        "academia"
+      ]
+    },
+    "essays": {
+      "id": "essays",
+      "title": "Essays",
+      "blurb": "Longer pieces that took a while",
+      "links": [],
+      "posts": [
+        "2026-06-01-tryst-with-fluid-mechanics",
+        "2026-04-30-what-was-in-my-doctoral-journey",
+        "2022-11-10-yeshu-satsang-toronto",
+        "2021-06-01-phd-survival-resources-for-non-einsteins",
+        "2021-04-10-shifting-disciplines-the-millennial-s-dilemma",
+        "2021-02-28-friends-and-flowers-at-iitk",
+        "2020-07-15-internships-building-a-resume-as-an-undergraduate"
+      ],
+      "order": 0,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-09-13T17:12:44Z",
+      "linkedFrom": [
+        "blogging"
+      ]
+    },
+    "gardening": {
+      "id": "gardening",
+      "title": "Gardening",
+      "blurb": "Slow work with a visible result",
+      "links": [],
+      "posts": [],
+      "order": 1,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/gardening/01.webp",
+          "thumb": "/media/categories/gardening/01.thumb.webp",
+          "w": 1536,
+          "h": 1536,
+          "lqip": "data:image/webp;base64,UklGRpQCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggpgAAAFADAJ0BKhAAEAADgFolsALsBpzWYIgA9Uv7AFVHzT8O8dAAAP5sQl+v26CWytu35vY5miO7PmHj+Kyuup+Rfyp/Jtetxad+1ZwW6Anpayv/9YB+rKQEZgbUs29o7/vw2RI2RKR9KRqpkZhJWfkxdNqAa51I/4Q+5bPvwD2aJDox7vO639fOy08hOaSmLOT51MyGBl5DpejVDicm86AAWKRURhHXAAA=",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-08T02:12:30Z",
+      "linkedFrom": [
+        "mindfulness"
+      ]
+    },
+    "indian-instruments": {
+      "id": "indian-instruments",
+      "title": "Indian Instruments",
+      "blurb": "Sitar, tabla, and bamboo flute",
+      "links": [
+        "bamboo-flute",
+        "sitar",
+        "tabla"
+      ],
+      "posts": [],
+      "order": 1,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-09-13T17:12:44Z",
+      "linkedFrom": [
+        "music"
+      ]
+    },
+    "listening": {
+      "id": "listening",
+      "title": "Listening",
+      "blurb": "What has been on repeat",
+      "links": [],
+      "posts": [
+        "2022-12-28-an-evening-at-chowdhury-house"
+      ],
+      "order": 2,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-09-13T17:12:45Z",
+      "linkedFrom": [
+        "music"
+      ]
+    },
+    "meditation": {
+      "id": "meditation",
+      "title": "Meditation",
+      "blurb": "Twenty minutes, some mornings",
+      "links": [],
+      "posts": [
+        "2026-09-13-sanskriti-yr"
+      ],
+      "order": 0,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/meditation/01.webp",
+          "thumb": "/media/categories/meditation/01.thumb.webp",
+          "w": 1080,
+          "h": 1080,
+          "lqip": "data:image/webp;base64,UklGRmwCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggfgAAAHACAJ0BKhAAEAADgFoliAJ0fwCpA9m0BugTMpAA/rp1f0AOfmvwJzp7/gjhHORlNoLO2iCiw3JEdXLpJbrjqbmk/JK9R/ap7ci1FFsiPhZTv18F1UWh86v87oQj3/E7wC9HZnaZZutwbdfxZl7zXdetEKQ1nSUyYWJDkXQAAA==",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-08T02:17:23Z",
+      "linkedFrom": [
+        "mindfulness"
+      ]
+    },
+    "mind-reading": {
+      "id": "mind-reading",
+      "title": "Mind Reading",
+      "blurb": "Amateur mentalism. A skill, not a claim",
+      "links": [],
+      "posts": [],
+      "order": 3,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-09-13T17:12:45Z",
+      "linkedFrom": [
+        "mindfulness"
+      ]
+    },
+    "mindfulness": {
+      "id": "mindfulness",
+      "title": "Mindfulness",
+      "blurb": "Sitting still, growing things, and reading slowly",
+      "links": [
+        "meditation",
+        "gardening",
+        "mind-reading",
+        "reading"
+      ],
+      "posts": [
+        "2026-09-13-sanskriti-yr",
+        "2022-11-10-yeshu-satsang-toronto"
+      ],
+      "order": 4,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/mindfulness/01.webp",
+          "thumb": "/media/categories/mindfulness/01.thumb.webp",
+          "w": 778,
+          "h": 778,
+          "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQABAAA4BaJZwC7AELS5kBiAAA/vgZ5RrpLstOvvEl/Ov/2NaNgaKZLox4ix2UhApvUJaeLc3Vc8n9aLavt4AA",
+          "alt": "Cartoon of Deepayan hugging an armful of potted plants: Mother-Payan",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-04T13:06:36Z",
+      "linkedFrom": []
+    },
+    "mountains": {
+      "id": "mountains",
+      "title": "Mountains",
+      "blurb": "The OG love",
+      "links": [],
+      "posts": [
+        "2026-09-13-sanskriti-yr",
+        "2023-06-05-granular-segregation-in-spiti",
+        "2019-03-25-getting-to-bhutan"
+      ],
+      "order": 1,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/mountains/01.webp",
+          "thumb": "/media/categories/mountains/01.thumb.webp",
+          "w": 1512,
+          "h": 1512,
+          "lqip": "data:image/webp;base64,UklGRmYCAABXRUJQVlA4WAoAAAAgAAAADgAADgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggeAAAAPABAJ0BKg8ADwADgFolqAJ0BiyNo3Q9AAD+6yyvUINV+3wAw6cREJ7CKC8ZjcR8YI4/iyRKLAB65WUjsUYVlDeluX92ez0k4XWgu9R5Kb+/5Ewspysv/Qv0BPxwFsJfVgd++On5yMkDpAsJXhra6xLTADyXaQAAAA==",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/mountains/02.webp",
+          "thumb": "/media/categories/mountains/02.thumb.webp",
+          "w": 1512,
+          "h": 1512,
+          "lqip": "data:image/webp;base64,UklGRmICAABXRUJQVlA4WAoAAAAgAAAADgAADgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggdAAAADACAJ0BKg8ADwADgFoloAJ0BiquB0scRnSQAP61XNeENRsJMCHW/EmqayAs+C7zslBIi5rpQOuWM69iCb1W5x+SLF923ZuebmCJ6b4TEzInPw+53rNXyrohaIfyQRkJzLLAJlJWiKJ3KMBhHVgH3gVaAAAA",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T17:28:19Z",
+      "linkedFrom": [
+        "travel"
+      ]
+    },
+    "mtech-iitk": {
+      "id": "mtech-iitk",
+      "title": "M.Tech, Aerospace Engineering, IIT Kanpur",
+      "blurb": "Computational Continuum Mechanics. 2018 to 2021.",
+      "links": [],
+      "posts": [
+        "2022-09-15-regolith-flow-top-shaped-asteroids",
+        "2021-06-01-granular-flow-elliptical-body"
+      ],
+      "order": 1,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-05T12:00:25Z",
+      "linkedFrom": [
+        "education"
+      ]
+    },
+    "music": {
+      "id": "music",
+      "title": "Music",
+      "blurb": "One Western instrument, three Indian ones, and a lot of listening",
+      "links": [
+        "listening",
+        "indian-instruments",
+        "violin"
+      ],
+      "posts": [
+        "2026-12-05-harmonica"
+      ],
+      "order": 1,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/music/01.webp",
+          "thumb": "/media/categories/music/01.thumb.webp",
+          "w": 795,
+          "h": 795,
+          "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQABAAA4BaJZwAAudnM45JfLwAAP74sxSvPC52OUpQDMFQlTZjs2+mAxrAt5/qnrPHxtpkdxiD5WTMtKQubH3gCMaRTAAA",
+          "alt": "Cartoon of Deepayan on a sofa, singing into two microphones at once: Karaoke-Payan",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/music/02.webp",
+          "thumb": "/media/categories/music/02.thumb.webp",
+          "w": 432,
+          "h": 432,
+          "lqip": "data:image/webp;base64,UklGRkoCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggXAAAAPABAJ0BKhAAEAADgFoljAAPkapFUICgogD+5pHwFukNv4MXiMftV8BQQu22w8656Y0a2hs5yTXfAJ++09eHscQzoc8+eMYRneJI1q7zN9G7yo1sXER1o+2TvEAA",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/music/03.webp",
+          "thumb": "/media/categories/music/03.thumb.webp",
+          "w": 1365,
+          "h": 1365,
+          "lqip": "data:image/webp;base64,UklGRlICAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggZAAAADACAJ0BKhAAEAADgFolsAJ0AQ8B5QKju5EAAP7yuAGVQeldNky1dkR2aJyA88qjdgcFPyd11jib8LTfSirrhO/q7G41w+hsN56ZJF/vDViYRCvBSym65HPqEIlq/8a/q8LmAAA=",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-04T18:59:54Z",
+      "linkedFrom": []
+    },
+    "notes": {
+      "id": "notes",
+      "title": "Notes",
+      "blurb": "Short things, published quickly",
+      "links": [],
+      "posts": [],
+      "order": 1,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-09-13T17:12:44Z",
+      "linkedFrom": [
+        "blogging"
+      ]
+    },
+    "phd-toronto": {
+      "id": "phd-toronto",
+      "title": "PhD, Physics, University of Toronto",
+      "blurb": "Earth Atmospheric and Planetary Physics Department. 2021 to 2026.",
+      "links": [],
+      "posts": [
+        "2021-08-20-arriving-in-toronto"
+      ],
+      "order": 0,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/phd-toronto/01.webp",
+          "thumb": "/media/categories/phd-toronto/01.thumb.webp",
+          "w": 1600,
+          "h": 1600,
+          "lqip": "data:image/webp;base64,UklGRrgCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUAgCAAAAAAIIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAGRyWFlaAAABVAAAABRnWFlaAAABaAAAABRiWFlaAAABfAAAABR3dHB0AAABkAAAABRyVFJDAAABpAAAAChnVFJDAAABpAAAAChiVFJDAAABpAAAAChjcHJ0AAABzAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAEYAAAAcAEQAaQBzAHAAbABhAHkAIABQADMAIABHAGEAbQB1AHQAIAB3AGkAdABoACAAcwBSAEcAQgAgAFQAcgBhAG4AcwBmAGUAcgAAWFlaIAAAAAAAAIPdAAA9vv///7tYWVogAAAAAAAASr8AALE3AAAKuVhZWiAAAAAAAAAoOwAAEQsAAMjLWFlaIAAAAAAAAPbWAAEAAAAA0y1wYXJhAAAAAAAEAAAAAmZmAADypwAADVkAABPQAAAKWwAAAAAAAAAAbWx1YwAAAAAAAAABAAAADGVuVVMAAAAgAAAAHABHAG8AbwBnAGwAZQAgAEkAbgBjAC4AIAAyADAAMQA2VlA4IIoAAABQAgCdASoQABAAA4BaJZQCdAYuX8AJFGdKBAAA/vCgXAEn0Slu2wghuG5lr3m5Zx0svyt3ughA02qsL634J3EOgQZGgG/HJkeER073P5fqZZLHHMeZ37Xb9uu2oXqilqG+mEG6cLibzuEoPkc/d/yEDzP5+LGElv4d4VohW1Z5Rg1o13TBoz/uSAA=",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-05T12:35:43Z",
+      "linkedFrom": [
+        "education"
+      ]
+    },
+    "physical": {
+      "id": "physical",
+      "title": "Physical Activities",
+      "blurb": "Biking, running, and other reasons to stay outside",
+      "links": [
+        "cycling",
+        "running"
+      ],
+      "posts": [],
+      "order": 2,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/physical/00.webp",
+          "thumb": "/media/categories/physical/00.thumb.webp",
+          "w": 677,
+          "h": 677,
+          "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQABAAA4BaJZwAD4qRbUYDL92s6gAA/vi2cDO30/ds7oqnFaC1d3mIsa8Xw+ZzQBWzJII4V6JPUAxOiT/DBNWicC/K2+0dP3DubAAsFzXv7biTjAKs/4dcr3o0YAAA",
+          "alt": "Cartoon of Deepayan in a headband beside a fat-tyre bike: Adventure-Payan",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/physical/02.webp",
+          "thumb": "/media/categories/physical/02.thumb.webp",
+          "w": 1600,
+          "h": 1600,
+          "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAQCdASoQABAAA4BaJYwCdADiS8w6AAD+jrFVjO16dzkd699+ZfOsOLKy/pNGaMYInfJVyXgtFN4jXATrc+mye4ukcpsmhQrC8+wx+nGnXQxBBzhfFFJ+hxfvnkTaTM5KpunXAAA=",
+          "alt": "Deepayan surfing a breaking wave",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/physical/03.webp",
+          "thumb": "/media/categories/physical/03.thumb.webp",
+          "w": 1600,
+          "h": 1600,
+          "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQABAAA4BaJZQAArCkbb2wAAD+55RBi/mHTwf2VVkJrKPkKx0KqdaGT4ZdzIvKeCKocsOZz6fVe9tbvf7sTSMjCCJOMVYVV7PrekaVFWhQAA==",
+          "alt": "Deepayan cycling along a lakeside path",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/physical/01.webp",
+          "thumb": "/media/categories/physical/01.thumb.webp",
+          "w": 1600,
+          "h": 1600,
+          "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwAgCdASoQABAAA4BaJYwCsBHAH/My/8WlAN3HsAAAzje4AiFlyeKbjsxExaMuYDbr0gIeeP1PA7xjR2ZO02P0Ti00AxTrrvS4QLa6Jj1LSrpMOX2J1f7lXUTvlmlCSlu0UwDpcNPRcQaUnUAAAA==",
+          "alt": "Deepayan with a race number at a night trail race",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T17:21:00Z",
+      "linkedFrom": []
+    },
+    "planets": {
+      "id": "planets",
+      "title": "Exoplanets",
+      "blurb": "Atmospheric physics, hot Jupiters, circumbinaries, tides, weather and climate, habitability",
+      "links": [],
+      "posts": [
+        "2026-12-07-planetary-atmospheres-as-bells",
+        "2025-09-12-planetary-rhythms",
+        "2025-02-10-atmospheric-thermodynamics-stability-and-the-adiabatic-parcel"
+      ],
+      "order": 1,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/planets/01.webp",
+          "thumb": "/media/categories/planets/01.thumb.webp",
+          "w": 1080,
+          "h": 1080,
+          "lqip": "data:image/webp;base64,UklGRlYCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggaAAAADACAJ0BKhAAEAADgFoliAAPic4vQQzdH3sAAP75GHLbK3GkX7c0JF/wDROyQ42t9VkXzv7hAF3I27aXZ+zLQw/PkTYXtXmBMKLITdHyIN8NHOJ3pv5lKww9yqIH+Gy4EogaZaVNV4AA",
+          "alt": "",
+          "caption": "Artists impression of an Exoplanet"
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T10:43:28Z",
+      "linkedFrom": [
+        "research"
+      ]
+    },
+    "poems": {
+      "id": "poems",
+      "title": "Poems",
+      "blurb": "Verse, in English and in Bengali",
+      "links": [],
+      "posts": [
+        "2026-01-01-new-year-26",
+        "2025-11-16-aattoprokash",
+        "2023-09-26-elephantrains",
+        "2023-08-16-clampearl",
+        "2021-08-03-a-listener-needs-a-listener-too",
+        "2017-07-25-communicator"
+      ],
+      "order": 3,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-09-13T00:00:00Z",
+      "updatedAt": "2026-09-13T00:00:00Z",
+      "linkedFrom": [
+        "blogging"
+      ]
+    },
+    "publications": {
+      "id": "publications",
+      "title": "Publications",
+      "blurb": "Ten papers out, two more in preparation",
+      "links": [],
+      "posts": [
+        "2025-09-12-planetary-rhythms",
+        "2025-05-20-meridional-circulation-molecular-weighted",
+        "2025-01-23-humanitys-last-exam",
+        "2024-07-01-meridional-circulation-streamlined",
+        "2022-09-15-regolith-flow-top-shaped-asteroids",
+        "2021-06-01-granular-flow-elliptical-body",
+        "2020-05-01-mechanical-or-gate"
+      ],
+      "order": 3,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/publications/01.webp",
+          "thumb": "/media/categories/publications/01.thumb.webp",
+          "w": 1080,
+          "h": 1080,
+          "lqip": "data:image/webp;base64,UklGRoICAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgglAAAALACAJ0BKhAAEAADgFolnAARBHxNOAHsAHg72YpTAAD+8nidB9us7z+fEh7ou5pjmYlmP05zSDHPDjNZDm6Pn+vVHxvrV/mLmViXyBwKeKBt8IFOVTcc2+2Nge5MoCFyLjTGZxoxeSZq50kWv3yl0qdEjuCCjgnn8WfRjpocSoDt6Xiu9GGFPnSoHQP06OHDVewAAAA=",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-05T17:41:19Z",
+      "linkedFrom": [
+        "academia"
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "title": "Reading",
+      "blurb": "Slowly, and usually more than one at a time",
+      "links": [],
+      "posts": [],
+      "order": 2,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-09-13T17:12:45Z",
+      "linkedFrom": [
+        "mindfulness"
+      ]
+    },
+    "research": {
+      "id": "research",
+      "title": "Research",
+      "blurb": "The questions themselves, grouped by what they orbit",
+      "links": [
+        "planets",
+        "stars",
+        "ai-and-computing",
+        "asteroids"
+      ],
+      "posts": [
+        "2026-06-01-tryst-with-fluid-mechanics"
+      ],
+      "order": 1,
+      "pinnedPosts": [],
+      "pinnedLinks": [
+        "planets",
+        "stars"
+      ],
+      "images": [
+        {
+          "src": "/media/categories/research/03.webp",
+          "thumb": "/media/categories/research/03.thumb.webp",
+          "w": 1376,
+          "h": 1376,
+          "lqip": "data:image/webp;base64,UklGRnACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggggAAAFACAJ0BKhAAEAADgFoljAJ0Bi1WUmtPgciDAAD+532fDLrD/1TM8ZrrIMSRerSX5DurOxVjy28tc2WxZ3oJIjvPBHxCXj+xYDiTy4Y3Jq5pp0STk1UvBY/vbeBWIezmWD3VRS7LVanIk02Sq0gO+QYX6a8mShJOjEeHFX80ADKAAAA=",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/research/01.webp",
+          "thumb": "/media/categories/research/01.thumb.webp",
+          "w": 849,
+          "h": 849,
+          "lqip": "data:image/webp;base64,UklGRmACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggcgAAAFACAJ0BKhAAEAADgFoljAAPkJCPZdmoMc4ngAD+7FsLR8tBNUZyVTq1GFV7itCPyc39NLiICb9/lQ/qPPSIOPK/BBEbjaB34qfRzL7wB2VqbzU/cErxO9QbbbmzUK56GuVAGuFeFPw+9XeAHTAvSRSAAA==",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/research/02.webp",
+          "thumb": "/media/categories/research/02.thumb.webp",
+          "w": 1200,
+          "h": 1200,
+          "lqip": "data:image/webp;base64,UklGRmQCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggdgAAABACAJ0BKhAAEAADgFolAE6AxWRtblGeroAA/Sqc2zZUy631PDEZ8epr+I7uC1jBPdrSW4JD7/K922ZzCxi2OEaZcTkRzvn1KCgx2C57RpD59dLH/9+xesd+ex91VVYBJVT6Kvnyjm6gkWWqAYjqxuCjQXIwAAA=",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/research/04.webp",
+          "thumb": "/media/categories/research/04.thumb.webp",
+          "w": 1600,
+          "h": 1600,
+          "lqip": "data:image/webp;base64,UklGRrwCAABXRUJQVlA4WAoAAAAgAAAADgAADgAASUNDUAgCAAAAAAIIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAGRyWFlaAAABVAAAABRnWFlaAAABaAAAABRiWFlaAAABfAAAABR3dHB0AAABkAAAABRyVFJDAAABpAAAAChnVFJDAAABpAAAAChiVFJDAAABpAAAAChjcHJ0AAABzAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAEYAAAAcAEQAaQBzAHAAbABhAHkAIABQADMAIABHAGEAbQB1AHQAIAB3AGkAdABoACAAcwBSAEcAQgAgAFQAcgBhAG4AcwBmAGUAcgAAWFlaIAAAAAAAAIPdAAA9vv///7tYWVogAAAAAAAASr8AALE3AAAKuVhZWiAAAAAAAAAoOwAAEQsAAMjLWFlaIAAAAAAAAPbWAAEAAAAA0y1wYXJhAAAAAAAEAAAAAmZmAADypwAADVkAABPQAAAKWwAAAAAAAAAAbWx1YwAAAAAAAAABAAAADGVuVVMAAAAgAAAAHABHAG8AbwBnAGwAZQAgAEkAbgBjAC4AIAAyADAAMQA2VlA4II4AAAAwAgCdASoPAA8AA4BaJaQAD4NwiA6mluRPwAD++Bnovl87TkK7FFTrgfl5pOVFS7wfPns60TPbSRuq0rcfv5q0BrC85GFeTvrSoHoGO1347HM0WavAB2bgjdzDPGfQ3rQ2KNCqOx5tmHrjnmNHNTH8dqrU5Zb43NXfPRJCDofGa7kG8ia7faXkyjXgFAAA",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T10:39:21Z",
+      "linkedFrom": [
+        "academia"
+      ]
+    },
+    "running": {
+      "id": "running",
+      "title": "Running",
+      "blurb": "Roads, not so much tracks, and trails",
+      "links": [],
+      "posts": [],
+      "order": 0,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/running/02.webp",
+          "thumb": "/media/categories/running/02.thumb.webp",
+          "w": 1600,
+          "h": 1600,
+          "lqip": "data:image/webp;base64,UklGRnACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggggAAAHACAJ0BKhAAEAADgFollAJ0BplGbTsPYonLeIAA3Pr3wVX/BYOoShWy3+f9vKt02RcoZm/FLn7p9kNI9ppWPnCgOgdcJrPprXLhYD7qhcrjPFAoSpVsyg2G3HAcALC+va8VWtda8EoRdHCmHwZN244tWA4pgmXRYUnECjC1wJ3wAAA=",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/running/01.webp",
+          "thumb": "/media/categories/running/01.thumb.webp",
+          "w": 1600,
+          "h": 1600,
+          "lqip": "data:image/webp;base64,UklGRoACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggkgAAAPACAJ0BKhAAEAADgFoljAAWAEwK8Sj1X9VSNODup+7oAP7zJXxEQ1wOT/a0I/oi2uoKN9iqBA43zZ6XuHtIR0J+nuYFu9gtP2dvqMPkhyTuP1umQLSD5/IPItzrs34xc8+TEpA1ityAsUM4RxKeZiPpGNKKBh3qmxMR/WxoKQcVwmMrX2tWtcL6kMllRp8jg4AA",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T17:19:19Z",
+      "linkedFrom": [
+        "physical"
+      ]
+    },
+    "sitar": {
+      "id": "sitar",
+      "title": "Sitar",
+      "blurb": "Long strings, longer practice",
+      "links": [],
+      "posts": [],
+      "order": 0,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-09-13T17:12:44Z",
+      "linkedFrom": [
+        "indian-instruments"
+      ]
+    },
+    "stars": {
+      "id": "stars",
+      "title": "Stars",
+      "blurb": "Differential rotation and meridional circulation inside stars",
+      "links": [],
+      "posts": [
+        "2025-05-20-meridional-circulation-molecular-weighted",
+        "2024-07-01-meridional-circulation-streamlined"
+      ],
+      "order": 0,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/stars/01.webp",
+          "thumb": "/media/categories/stars/01.thumb.webp",
+          "w": 338,
+          "h": 338,
+          "lqip": "data:image/webp;base64,UklGRoQCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgglgAAAFADAJ0BKhAAEAADgFolsAJ0PeS0qD2HvJVBywe74W7f664AAP7zY0lWY4m+qgMRk/8zWueUPt7O52v0S7cuGanvwZ4d1bj3PbOUE80KpkiO8LA+pUQkkfaBy2Z5Lh1c+bkPzbmT7WTfFMwBNg1v2Do4u+353eQ/fHiep8eOXWaxf9FF/7dPj3Fb0xbHarddtfa3l3AAAA==",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T11:23:54Z",
+      "linkedFrom": [
+        "research"
+      ]
+    },
+    "tabla": {
+      "id": "tabla",
+      "title": "Tabla",
+      "blurb": "Counting in cycles",
+      "links": [],
+      "posts": [],
+      "order": 1,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-09-13T17:12:44Z",
+      "linkedFrom": [
+        "indian-instruments"
+      ]
+    },
+    "teaching": {
+      "id": "teaching",
+      "title": "Teaching",
+      "blurb": "An ant teaches a lot. So do bees. I try to bee like an ant.",
+      "links": [],
+      "posts": [
+        "2026-05-18-a-question-bank-populated-through-my-phd"
+      ],
+      "order": 5,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/teaching/01.webp",
+          "thumb": "/media/categories/teaching/01.thumb.webp",
+          "w": 1054,
+          "h": 1054,
+          "lqip": "data:image/webp;base64,UklGRkACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggUgAAANABAJ0BKhAAEAADgFolnAACncpC4VzgAP7SkgER1vYHMHVii93/b4eLoHLo+lJe9fzxxFaXGeslmpzNI8oEUVLzajuxdZmT72cSK+rAHy3i4AA=",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T12:18:08Z",
+      "linkedFrom": [
+        "academia"
+      ]
+    },
+    "travel": {
+      "id": "travel",
+      "title": "Travel",
+      "blurb": "Conferences, mountains, and cities walked until they make sense",
+      "links": [
+        "mountains",
+        "conferences",
+        "cities"
+      ],
+      "posts": [
+        "2026-09-13-sanskriti-yr",
+        "2025-09-05-420-km-along-lake-erie"
+      ],
+      "order": 3,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/travel/01.webp",
+          "thumb": "/media/categories/travel/01.thumb.webp",
+          "w": 1600,
+          "h": 1600,
+          "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoQABAAA4BaJaACdAELTs/DTAAA/eJ0+giVACMwM8uH0GjDTQRZH2VL1p3OpITz/OSCuZPiKPl1ORgbDYV+2ycBFqVjKFnOJfGcQDtRyPbcyC4FkWMAy7H0a73DUH5IAAA=",
+          "alt": "A river city with an arched bridge and orange roofs",
+          "caption": ""
+        },
+        {
+          "src": "/media/categories/travel/02.webp",
+          "thumb": "/media/categories/travel/02.thumb.webp",
+          "w": 768,
+          "h": 768,
+          "lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQABAAA4BaJQBOgBYBuDMjoAD+6saojvll+nGepU3Ewayj5oWmPcfv+Iph8vqp1JLTLe0TbFNmyYAA",
+          "alt": "A person sitting by a lake with a goose in front",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-07T17:20:05Z",
+      "linkedFrom": []
+    },
+    "violin": {
+      "id": "violin",
+      "title": "Violin",
+      "blurb": "The one with a bow, curved like a wave",
+      "links": [],
+      "posts": [],
+      "order": 0,
+      "pinnedPosts": [],
+      "pinnedLinks": [],
+      "images": [
+        {
+          "src": "/media/categories/violin/01.webp",
+          "thumb": "/media/categories/violin/01.thumb.webp",
+          "w": 1000,
+          "h": 1000,
+          "lqip": "data:image/webp;base64,UklGRpYCAABXRUJQVlA4WAoAAAAwAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZBTFBIRAAAAAFXoJCRJOYKxdm8P8wTNI2ICLxpuacChZBtVfcavGvwJDIKIIQQUoi13gchov8TgPQNGIQ7sBPwJ7WRzwpMQg6BzwEAVlA4IFwAAADwAQCdASoQABAAA4BaJaACw7YqCtT2OAAA+dhEF/b5nbAyBB8AWoiNBg40u4J/ezgCWxsHCrI1OfxblaZVniFzIc3ZQyciiLHCYxTRddPSsWVFl5J4G0tN4AAAAA==",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "createdAt": "2026-08-24T09:00:00Z",
+      "updatedAt": "2026-12-04T19:02:42Z",
+      "linkedFrom": [
+        "music"
+      ]
+    }
+  },
+  "posts": {
+    "2017-07-25-communicator": {
+      "id": "2017-07-25-communicator",
+      "title": "Communicator",
+      "subtitle": "",
+      "date": "2017-07-25",
+      "place": null,
+      "categories": [
+        "poems"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": null,
+      "lqip": null,
+      "mediaCount": 0
+    },
+    "2019-03-25-getting-to-bhutan": {
+      "id": "2019-03-25-getting-to-bhutan",
+      "title": "Getting to Bhutan",
+      "subtitle": "",
+      "date": "2019-03-25",
+      "place": null,
+      "categories": [
+        "mountains"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2019-03-25-getting-to-bhutan/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QKmRXhpZgAATU0AKgAAAAgACAEPAAIAAAAHAAAAbgEQAAIAAAAIAAAAdgEaAAUAAAABAAAAfgEbAAUAAAABAAAAhgEoAAMAAAABAAIAAAEyAAIAAAAUAAAAjodpAAQAAAABAAAAooglAAQAAAABAAACXAAAAABYaWFvbWkAAFJlZG1pIDUAAAAASAAAAAEAAABIAAAAATIwMTk6MDM6MjEgMTE6MjQ6MTcAABuCmgAFAAAAAQAAAeyCnQAFAAAAAQAAAfSIIgADAAAAAQAAAACIJwADAAAAAQBkAACQAAAHAAAABDAyMjCQAwACAAAAFAAAAfyQBAACAAAAFAAAAhCRAQAHAAAABAECAwCSAQAKAAAAAQAAAiSSAgAFAAAAAQAAAiySAwAKAAAAAQAAAjSSBwADAAAAAQACAACSCQADAAAAAQAQAACSCgAFAAAAAQAAAjySkAACAAAABwAAAkSSkQACAAAABwAAAkySkgACAAAABwAAAlSgAAAHAAAABDAxMDCgAQADAAAAAQABAACgAgAEAAAAAQAAABCgAwAEAAAAAQAAABCiFwADAAAAAQACAACjAQAHAAAAAQEAAACkAgADAAAAAQAAAACkAwADAAAAAQAAAACkBQADAAAAAQAaAACkBgADAAAAAQAAAAAAAAAAAAAAAQAAB3kAAAALAAAABTIwMTk6MDM6MjEgMTE6MjQ6MTcAMjAxOTowMzoyMSAxMToyNDoxNwAAACqVAAAD6AAAAOMAAABkAAADWwAAAGQAAAF9AAAAZDE3MDg2MwAAMTcwODYzAAAxNzA4NjMAAAACAAcABQAAAAMAAAJ6AB0AAgAAAAsAAAKSAAAAAAAAAAUAAAABAAAANgAAAAEAAAARAAAAATIwMTk6MDM6MjEAAP/AABEIABAAEAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2wBDAAwMDAwMDBQMDBQdFBQUHScdHR0dJzEnJycnJzE7MTExMTExOzs7Ozs7OztHR0dHR0dTU1NTU11dXV1dXV1dXV3/2wBDAQ4PDxgWGCgWFihhQjZCYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWH/3QAEAAH/2gAMAwEAAhEDEQA/AOqGofKQHB/lVC4uXfkbfwrlnu0glkt0QlUAABYls9PrUVr5k0zxBSGU9iSOfUE5/Wl7WN+UfI7XP//Z",
+      "mediaCount": 2
+    },
+    "2020-05-01-mechanical-or-gate": {
+      "id": "2020-05-01-mechanical-or-gate",
+      "title": "A logic gate with no electricity in it",
+      "subtitle": "Bistable arches, and computation you can hold",
+      "date": "2020-05-01",
+      "place": null,
+      "categories": [
+        "btech-iiest",
+        "ai-and-computing",
+        "publications"
+      ],
+      "tags": [
+        "mechanisms",
+        "MEMS",
+        "bistable"
+      ],
+      "order": 0,
+      "thumb": "/media/posts/2020-05-01-mechanical-or-gate/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAABQAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgABQAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8AxBLcf2o371seeeMn+99aWGa5OpY81sed0yf731pg/wCQm/8A13P/AKFSw/8AIS/7bf8As1AH/9k=",
+      "mediaCount": 1
+    },
+    "2020-07-15-internships-building-a-resume-as-an-undergraduate": {
+      "id": "2020-07-15-internships-building-a-resume-as-an-undergraduate",
+      "title": "Internships: Building a Resume as an Undergraduate",
+      "subtitle": "",
+      "date": "2020-07-15",
+      "place": null,
+      "categories": [
+        "essays"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": null,
+      "lqip": null,
+      "mediaCount": 0
+    },
+    "2021-02-28-friends-and-flowers-at-iitk": {
+      "id": "2021-02-28-friends-and-flowers-at-iitk",
+      "title": "Friends and flowers at IITK",
+      "subtitle": "",
+      "date": "2021-02-28",
+      "place": null,
+      "categories": [
+        "essays"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2021-02-28-friends-and-flowers-at-iitk/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAD/wAARCAAQABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAMDAwMDAwUDAwUHRQUFB0nHR0dHScxJycnJycxOzExMTExMTs7Ozs7Ozs7R0dHR0dHU1NTU1NdXV1dXV1dXV1d/9sAQwEODw8YFhgoFhYoYUI2QmFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFh/90ABAAB/9oADAMBAAIRAxEAPwDNGqajcTGK3jVjGpJ2LsLKvfjn8Kltw17FPaXmbRo0DIqrlnA656cnI7VDa27vcS3RyDzg9s9Tj1wDyK0FxJK0t0cyxpsQjuh9PcH+tRzW2K6H/9k=",
+      "mediaCount": 7
+    },
+    "2021-04-10-shifting-disciplines-the-millennial-s-dilemma": {
+      "id": "2021-04-10-shifting-disciplines-the-millennial-s-dilemma",
+      "title": "Shifting Disciplines: The Millennial's Dilemma",
+      "subtitle": "",
+      "date": "2021-04-10",
+      "place": null,
+      "categories": [
+        "essays"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2021-04-10-shifting-disciplines-the-millennial-s-dilemma/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgAEAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8AqSxPCqsIYTggcg4OBz379auRGy+fzUQLsJwFJJHcDntWbHctOmxrhY1XpvJ5pLi8jtwWR/NOANy9CM8g/WplCUdyuaL2P//Z",
+      "mediaCount": 1
+    },
+    "2021-06-01-granular-flow-elliptical-body": {
+      "id": "2021-06-01-granular-flow-elliptical-body",
+      "title": "Landslides on a rotating ellipse",
+      "subtitle": "The M.Tech thesis, and three projects of continuum mechanics",
+      "date": "2021-06-01",
+      "place": "Kanpur, India",
+      "categories": [
+        "asteroids",
+        "mtech-iitk",
+        "publications"
+      ],
+      "tags": [
+        "thesis",
+        "IIT Kanpur"
+      ],
+      "order": 0,
+      "thumb": "/media/posts/2021-06-01-granular-flow-elliptical-body/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAADAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgADAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A4XQLKC9vtlwNyIpbb69v60a/ZQWN9stxtR1DbfTqP6VmWt1PZzC4t22uKLq6nvJjPcNudqx5Ze05r6Af/9k=",
+      "mediaCount": 1
+    },
+    "2021-06-01-phd-survival-resources-for-non-einsteins": {
+      "id": "2021-06-01-phd-survival-resources-for-non-einsteins",
+      "title": "PhD Survival Resources for Non-Einsteins",
+      "subtitle": "",
+      "date": "2021-06-01",
+      "place": null,
+      "categories": [
+        "essays"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2021-06-01-phd-survival-resources-for-non-einsteins/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgAEAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A4cadCJGibBI6ENxVmLSrZm+ZSQOCcnr2qib+LGV6k8n2qzHqcQABJA9AP60E6n//2Q==",
+      "mediaCount": 1
+    },
+    "2021-08-03-a-listener-needs-a-listener-too": {
+      "id": "2021-08-03-a-listener-needs-a-listener-too",
+      "title": "A Listener Needs a Listener Too",
+      "subtitle": "",
+      "date": "2021-08-03",
+      "place": null,
+      "categories": [
+        "poems"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": null,
+      "lqip": null,
+      "mediaCount": 0
+    },
+    "2021-08-20-arriving-in-toronto": {
+      "id": "2021-08-20-arriving-in-toronto",
+      "title": "McLennan",
+      "subtitle": "Starting the PhD in a mostly stairwell",
+      "date": "2021-08-20",
+      "place": "Toronto, Canada",
+      "categories": [
+        "phd-toronto",
+        "cities"
+      ],
+      "tags": [
+        "toronto",
+        "beginnings"
+      ],
+      "order": 0,
+      "thumb": "/media/posts/2021-08-20-arriving-in-toronto/01.thumb.webp",
+      "lqip": "data:image/webp;base64,UklGRngCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggigAAADACAJ0BKhAAEAADgFolAE6AxVq7ke/Tyj1wAP1ou/kkZa9f8CiTMKgT5tz+9caP1YSpf++RivwnjIE2yUidDy9u1S58ErMjLq/CgmJfnTp9vYImxBdDs4SX4aqN3MWKn5pUbpmw8dlEo1bIp9kv3IP5JloN8h27TDRFHQ53f4fSruU4jwRKBKAAAA==",
+      "mediaCount": 3
+    },
+    "2022-08-20-fdse-2022-two-weeks-at-ecole-polytechnique": {
+      "id": "2022-08-20-fdse-2022-two-weeks-at-ecole-polytechnique",
+      "title": "FDSE 2022: Two Weeks at École Polytechnique",
+      "subtitle": "",
+      "date": "2022-08-20",
+      "place": null,
+      "categories": [
+        "conferences"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2022-08-20-fdse-2022-two-weeks-at-ecole-polytechnique/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBARXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/+ICKElDQ19QUk9GSUxFAAEBAAACGAAAAAAEMAAAbW50clJHQiBYWVogAAAAAAAAAAAAAAAAYWNzcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPbWAAEAAAAA0y0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJZGVzYwAAAPAAAAB0clhZWgAAAWQAAAAUZ1hZWgAAAXgAAAAUYlhZWgAAAYwAAAAUclRSQwAAAaAAAAAoZ1RSQwAAAaAAAAAoYlRSQwAAAaAAAAAod3RwdAAAAcgAAAAUY3BydAAAAdwAAAA8bWx1YwAAAAAAAAABAAAADGVuVVMAAABYAAAAHABzAFIARwBCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9wYXJhAAAAAAAEAAAAAmZmAADypwAADVkAABPQAAAKWwAAAAAAAAAAWFlaIAAAAAAAAPbWAAEAAAAA0y1tbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/wAARCAAQABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAMDAwMDAwUDAwUHRQUFB0nHR0dHScxJycnJycxOzExMTExMTs7Ozs7Ozs7R0dHR0dHU1NTU1NdXV1dXV1dXV1d/9sAQwEODw8YFhgoFhYoYUI2QmFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFh/90ABAAB/9oADAMBAAIRAxEAPwDDtfDM1w25XXCttbJAwRWzD4YYITuU54J447ZH9KD9rmAH2Fk5+bB7EY4APUHnmrFwt5Owc2TkIOV3YDexHpxRqFkf/9k=",
+      "mediaCount": 5
+    },
+    "2022-09-15-regolith-flow-top-shaped-asteroids": {
+      "id": "2022-09-15-regolith-flow-top-shaped-asteroids",
+      "title": "Why rubble piles are shaped like spinning tops",
+      "subtitle": "Non-Newtonian granular rheology, and spin evolution over long timescales",
+      "date": "2022-09-15",
+      "place": null,
+      "categories": [
+        "asteroids",
+        "publications",
+        "mtech-iitk"
+      ],
+      "tags": [
+        "asteroids",
+        "granular flow"
+      ],
+      "order": 0,
+      "thumb": "/media/posts/2022-09-15-regolith-flow-top-shaped-asteroids/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAACQAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgACQAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A4Rp9OfTYbdLYicPlpN3UdxWaVjEcmFOdw2nI4HOQffpUFFAH/9k=",
+      "mediaCount": 2
+    },
+    "2022-11-10-yeshu-satsang-toronto": {
+      "id": "2022-11-10-yeshu-satsang-toronto",
+      "title": "Yeshu Satsang, Toronto",
+      "subtitle": "",
+      "date": "2022-11-10",
+      "place": null,
+      "categories": [
+        "essays",
+        "mindfulness"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2022-11-10-yeshu-satsang-toronto/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAD/wAARCAAQABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAMDAwMDAwUDAwUHRQUFB0nHR0dHScxJycnJycxOzExMTExMTs7Ozs7Ozs7R0dHR0dHU1NTU1NdXV1dXV1dXV1d/9sAQwEODw8YFhgoFhYoYUI2QmFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFh/90ABAAB/9oADAMBAAIRAxEAPwBsdws85idTiInb+Hv61duJ45LcpKcYIB288EVDcQs6BoueOR61St45wzROnyOOc9sdKxVFNXXQ3VfW0+p//9k=",
+      "mediaCount": 1
+    },
+    "2022-12-28-an-evening-at-chowdhury-house": {
+      "id": "2022-12-28-an-evening-at-chowdhury-house",
+      "title": "An Evening at Chowdhury House",
+      "subtitle": "",
+      "date": "2022-12-28",
+      "place": null,
+      "categories": [
+        "listening"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2022-12-28-an-evening-at-chowdhury-house/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQABLAEsAAD/4QCARXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAIdpAAQAAAABAAAATgAAAAAAAAEsAAAAAQAAASwAAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAAABCgAwAEAAAAAQAAABAAAAAA/8AAEQgAEAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8AwWuPICRMiyEHLAjg+3rn0psd1GN2EBJGQD7dqSKKSynSUuCRkjPII/Oqs9yplcuqsHV2GOxIyMEehrjdCKSuj1KdZtyaZ//Z",
+      "mediaCount": 1
+    },
+    "2023-06-05-granular-segregation-in-spiti": {
+      "id": "2023-06-05-granular-segregation-in-spiti",
+      "title": "Granular Segregation in Spiti",
+      "subtitle": "",
+      "date": "2023-06-05",
+      "place": null,
+      "categories": [
+        "asteroids",
+        "mountains"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2023-06-05-granular-segregation-in-spiti/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QCARXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAIdpAAQAAAABAAAATgAAAAAAAABIAAAAAQAAAEgAAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAAABCgAwAEAAAAAQAAABAAAAAA/8IAEQgAEAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAMCBAEFAAYHCAkKC//EAMMQAAEDAwIEAwQGBAcGBAgGcwECAAMRBBIhBTETIhAGQVEyFGFxIweBIJFCFaFSM7EkYjAWwXLRQ5I0ggjhU0AlYxc18JNzolBEsoPxJlQ2ZJR0wmDShKMYcOInRTdls1V1pJXDhfLTRnaA40dWZrQJChkaKCkqODk6SElKV1hZWmdoaWp3eHl6hoeIiYqQlpeYmZqgpaanqKmqsLW2t7i5usDExcbHyMnK0NTV1tfY2drg5OXm5+jp6vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAQIAAwQFBgcICQoL/8QAwxEAAgIBAwMDAgMFAgUCBASHAQACEQMQEiEEIDFBEwUwIjJRFEAGMyNhQhVxUjSBUCSRoUOxFgdiNVPw0SVgwUThcvEXgmM2cCZFVJInotIICQoYGRooKSo3ODk6RkdISUpVVldYWVpkZWZnaGlqc3R1dnd4eXqAg4SFhoeIiYqQk5SVlpeYmZqgo6SlpqeoqaqwsrO0tba3uLm6wMLDxMXGx8jJytDT1NXW19jZ2uDi4+Tl5ufo6ery8/T19vf4+fr/2wBDAAwMDAwMDBQMDBQdFBQUHScdHR0dJzEnJycnJzE7MTExMTExOzs7Ozs7OztHR0dHR0dTU1NTU11dXV1dXV1dXV3/2wBDAQ4PDxgWGCgWFihhQjZCYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWH/2gAMAwEAAhEDEQAAAXKm+zb/2gAIAQEAAQUCVJKWZFKTkC6l/wD/2gAIAQMRAT8BoP8A/9oACAECEQE/Adxf/9oACAEBAAY/AvJ40fp2/8QAMxABAAMAAgICAgIDAQEAAAILAREAITFBUWFxgZGhscHw0RDh8SAwQFBgcICQoLDA0OD/2gAIAQEAAT8hgOEM5XahPZYH9uL6G//aAAwDAQACEQMRAAAQT//EADMRAQEBAAMAAQIFBQEBAAEBCQEAESExEEFRYSBx8JGBobHRweHxMEBQYHCAkKCwwNDg/9oACAEDEQE/EFr/2gAIAQIRAT8QA+b/2gAIAQEAAT8QwSAYdn7s0IIl/poQ6ORCInkXksSQ88oCHzv1f//Z",
+      "mediaCount": 2
+    },
+    "2023-08-16-clampearl": {
+      "id": "2023-08-16-clampearl",
+      "title": "Clampearl",
+      "subtitle": "",
+      "date": "2023-08-16",
+      "place": null,
+      "categories": [
+        "poems"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": null,
+      "lqip": null,
+      "mediaCount": 0
+    },
+    "2023-08-22-the-discrete-element-method": {
+      "id": "2023-08-22-the-discrete-element-method",
+      "title": "The Discrete Element Method",
+      "subtitle": "Particle by particle",
+      "date": "2023-08-22",
+      "place": null,
+      "categories": [
+        "asteroids",
+        "ai-and-computing"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2023-08-22-the-discrete-element-method/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgAEAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A4rw/pkOoTSPccxxAcdMk9KPEGmQ6fOj2/EcoPHXBHWjw/qcWnzutxxHKBz1wR0o8QanFqE6Lb8xxA89Mk9a5ff8AbeQH/9k=",
+      "mediaCount": 1
+    },
+    "2023-09-26-elephantrains": {
+      "id": "2023-09-26-elephantrains",
+      "title": "Elephantrains",
+      "subtitle": "",
+      "date": "2023-09-26",
+      "place": null,
+      "categories": [
+        "poems"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": null,
+      "lqip": null,
+      "mediaCount": 0
+    },
+    "2024-03-20-on-eli-tziperman-s-noble-lectures": {
+      "id": "2024-03-20-on-eli-tziperman-s-noble-lectures",
+      "title": "On Eli Tziperman's Noble Lectures",
+      "subtitle": "",
+      "date": "2024-03-20",
+      "place": null,
+      "categories": [
+        "conferences"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2024-03-20-on-eli-tziperman-s-noble-lectures/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgAEAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8AA46H+VXJIoVtI51fLuSCmBwB3qkiPK5CAttGSAM4rauNHdLNbqEA7VzIO/rms1H3r3Hdn//Z",
+      "mediaCount": 1
+    },
+    "2024-07-01-meridional-circulation-streamlined": {
+      "id": "2024-07-01-meridional-circulation-streamlined",
+      "title": "Pen and paper still work",
+      "subtitle": "Analytical rotation profiles as a benchmark for stellar evolution codes",
+      "date": "2024-07-01",
+      "place": null,
+      "categories": [
+        "stars",
+        "publications"
+      ],
+      "tags": [
+        "stars",
+        "GAFD",
+        "analytics"
+      ],
+      "order": 0,
+      "thumb": "/media/posts/2024-07-01-meridional-circulation-streamlined/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgAEAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A4yz0lfISeYBzINyjPAHvjvUV9YQCBp4BtZOSOxHSrmnavZi3itrtNvldwT8w9/So9Q1O0CyR2IB80YPHAHtmudc/MdT5OU//2Q==",
+      "mediaCount": 1
+    },
+    "2024-10-18-constitutive-laws": {
+      "id": "2024-10-18-constitutive-laws",
+      "title": "Constitutive Laws",
+      "subtitle": "",
+      "date": "2024-10-18",
+      "place": null,
+      "categories": [
+        "asteroids"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": null,
+      "lqip": null,
+      "mediaCount": 0
+    },
+    "2025-01-23-humanitys-last-exam": {
+      "id": "2025-01-23-humanitys-last-exam",
+      "title": "Humanity's Last Exam",
+      "subtitle": "Writing physics questions that current models cannot answer",
+      "date": "2025-01-23",
+      "place": null,
+      "categories": [
+        "ai-and-computing",
+        "publications"
+      ],
+      "tags": [
+        "LLM",
+        "benchmark",
+        "Nature"
+      ],
+      "order": 0,
+      "thumb": "/media/posts/2025-01-23-humanitys-last-exam/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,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",
+      "mediaCount": 1
+    },
+    "2025-02-10-atmospheric-thermodynamics-stability-and-the-adiabatic-parcel": {
+      "id": "2025-02-10-atmospheric-thermodynamics-stability-and-the-adiabatic-parcel",
+      "title": "Atmospheric Thermodynamics: Stability and the Adiabatic Parcel",
+      "subtitle": "",
+      "date": "2025-02-10",
+      "place": null,
+      "categories": [
+        "planets"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2025-02-10-atmospheric-thermodynamics-stability-and-the-adiabatic-parcel/01.thumb.webp",
+      "lqip": "data:image/webp;base64,UklGRlACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggYgAAADACAJ0BKhAAEAADgFolAE6AxdfhPugKKsdQAP71Q0PdfdNqDko6te2x3hnMNlbtbzeBtmmbdPWa9HZuczpIIX+I5n7c9U6fzEjxJZ3FpsBeLEa+EUdg2j5E1OpxADuAAcAA",
+      "mediaCount": 1
+    },
+    "2025-05-20-meridional-circulation-molecular-weighted": {
+      "id": "2025-05-20-meridional-circulation-molecular-weighted",
+      "title": "What composition does to circulation",
+      "subtitle": "Molecular weight gradients, and the abundances just below the convective zone",
+      "date": "2025-05-20",
+      "place": null,
+      "categories": [
+        "stars",
+        "publications"
+      ],
+      "tags": [
+        "stars",
+        "ApJ",
+        "solar physics"
+      ],
+      "order": 0,
+      "thumb": "/media/posts/2025-05-20-meridional-circulation-molecular-weighted/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAABQAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgABQAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A37S1l/teOQSkBDLuHzHduzjOWI4+ldYiYUAk/WsC0/5CJ+r/ANa6JegqYxS2G3c//9k=",
+      "mediaCount": 2
+    },
+    "2025-09-05-420-km-along-lake-erie": {
+      "id": "2025-09-05-420-km-along-lake-erie",
+      "title": "420 km Along Lake Erie",
+      "subtitle": "",
+      "date": "2025-09-05",
+      "place": null,
+      "categories": [
+        "cycling",
+        "travel"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2025-09-05-420-km-along-lake-erie/07.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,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",
+      "mediaCount": 18
+    },
+    "2025-09-12-planetary-rhythms": {
+      "id": "2025-09-12-planetary-rhythms",
+      "title": "Planetary Rhythms",
+      "subtitle": "Asynchronous planets mimic tidally locked ones",
+      "date": "2025-09-12",
+      "place": null,
+      "categories": [
+        "planets",
+        "publications"
+      ],
+      "tags": [
+        "exoplanets",
+        "ApJ",
+        "solo author"
+      ],
+      "order": 0,
+      "thumb": "/media/posts/2025-09-12-planetary-rhythms/03.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QWwRXhpZgAATU0AKgAAAAgABwEOAAIAAARKAAAAYgEaAAUAAAABAAAErAEbAAUAAAABAAAEtAEoAAMAAAABAAIAAAE7AAIAAAAVAAAEvIKYAAIAAAC3AAAE0odpAAQAAAABAAAFigAAAABBbiBleWViYWxsIHBsYW5ldCBpcyBhIGh5cG90aGV0aWNhbCB0eXBlIG9mIHRpZGFsbHkgbG9ja2VkIHBsYW5ldCwgZm9yIHdoaWNoIHRpZGFsIGxvY2tpbmcgaW5kdWNlcyBzcGF0aWFsIGZlYXR1cmVzIChmb3IgZXhhbXBsZSBpbiB0aGUgZ2VvZ3JhcGh5IG9yIGNvbXBvc2l0aW9uIG9mIHRoZSBwbGFuZXQpIHJlc2VtYmxpbmcgYW4gZXllYmFsbC4gVGhleSBhcmUgdGVycmVzdHJpYWwgcGxhbmV0cyB3aGVyZSBsaXF1aWRzIG1heSBiZSBwcmVzZW50LCBpbiB3aGljaCB0aWRhbCBsb2NraW5nIHdpbGwgaW5kdWNlIGEgc3BhdGlhbGx5IGRlcGVuZGVudCB0ZW1wZXJhdHVyZSBncmFkaWVudCAodGhlIHBsYW5ldCB3aWxsIGJlIGhvdHRlciBvbiB0aGUgc2lkZSBmYWNpbmcgdGhlIHN0YXIgYW5kIGNvbGRlciBvbiB0aGUgb3RoZXIgc2lkZSkuIAoKQSAiY29sZCIgZXllYmFsbCBwbGFuZXQsIHVzdWFsbHkgZmFydGhlciBmcm9tIHRoZSBzdGFyLCB3aWxsIGhhdmUgbGlxdWlkIG9uIHRoZSBzaWRlIGZhY2luZyB0aGUgaG9zdCBzdGFyIHdoaWxlIHRoZSByZXN0IG9mIGl0cyBzdXJmYWNlIGlzIG1hZGUgb2YgaWNlIGFuZCByb2Nrcy4KCkJlY2F1c2UgbW9zdCBwbGFuZXRhcnkgYm9kaWVzIGhhdmUgYSBuYXR1cmFsIHRlbmRlbmN5IHRvd2FyZCBiZWNvbWluZyB0aWRhbGx5IGxvY2tlZCB0byB0aGVpciBob3N0IGJvZHkgb24gYSBsb25nIGVub3VnaCB0aW1lbGluZSwgaXQgaXMgdGhvdWdodCB0aGF0IGV5ZWJhbGwgcGxhbmV0cyBtYXkgYmUgY29tbW9uIGFuZCBjb3VsZCBob3N0IGxpZmUsIHBhcnRpY3VsYXJseSBpbiBwbGFuZXRhcnkgc3lzdGVtcyBvcmJpdGluZyByZWQgYW5kIGJyb3duIGR3YXJmIHN0YXJzIHdoaWNoIGhhdmUgbGlmZXNwYW5zIG11Y2ggbG9uZ2VyIHRoYW4gb3RoZXIgbWFpbiBzZXF1ZW5jZSBzdGFycy4KCktlcGxlci0xNjUyYiBpcyBwb3RlbnRpYWxseSBhbiBleWViYWxsIHBsYW5ldC4gVGhlIFRSQVBQSVNULTEgc3lzdGVtIG1heSBjb250YWluIHNldmVyYWwgc3VjaCBwbGFuZXRzLgoKSW1hZ2UgY3JlYXRlZCBieSBQYWJsbyBDYXJsb3MgQnVkYXNzaSBpbiAyMDIzIChwYWJsb2Nhcmxvc2J1ZGFzc2kuY29tKQAAAABIAAAAAQAAAEgAAAABUGFibG8gQ2FybG9zIEJ1ZGFzc2kAADEwODBweCB4IDEwODBweCB2ZXJzaW9uIGxpc2VuY2VkIHVuZGVyIENyZWF0aXZlIENvbW1vbnMgQXR0cmlidXRpb24tU2hhcmUgQWxpa2UgNC4wIEludGVybmF0aW9uYWwuIEJhY2tncm91bmQgaW1hZ2UgYnkgRVNPL1MuIEJydW5pZXIgLSBDcmVhdGl2ZSBDb21tb25zIEF0dHJpYnV0aW9uIDQuMCBJbnRlcm5hdGlvbmFsAAAAAqACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAD/7QSWUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAABF0cAVoAAxslRxwCAAACAAIcAngESUFuIGV5ZWJhbGwgcGxhbmV0IGlzIGEgaHlwb3RoZXRpY2FsIHR5cGUgb2YgdGlkYWxseSBsb2NrZWQgcGxhbmV0LCBmb3Igd2hpY2ggdGlkYWwgbG9ja2luZyBpbmR1Y2VzIHNwYXRpYWwgZmVhdHVyZXMgKGZvciBleGFtcGxlIGluIHRoZSBnZW9ncmFwaHkgb3IgY29tcG9zaXRpb24gb2YgdGhlIHBsYW5ldCkgcmVzZW1ibGluZyBhbiBleWViYWxsLiBUaGV5IGFyZSB0ZXJyZXN0cmlhbCBwbGFuZXRzIHdoZXJlIGxpcXVpZHMgbWF5IGJlIHByZXNlbnQsIGluIHdoaWNoIHRpZGFsIGxvY2tpbmcgd2lsbCBpbmR1Y2UgYSBzcGF0aWFsbHkgZGVwZW5kZW50IHRlbXBlcmF0dXJlIGdyYWRpZW50ICh0aGUgcGxhbmV0IHdpbGwgYmUgaG90dGVyIG9uIHRoZSBzaWRlIGZhY2luZyB0aGUgc3RhciBhbmQgY29sZGVyIG9uIHRoZSBvdGhlciBzaWRlKS4gCgpBICJjb2xkIiBleWViYWxsIHBsYW5ldCwgdXN1YWxseSBmYXJ0aGVyIGZyb20gdGhlIHN0YXIsIHdpbGwgaGF2ZSBsaXF1aWQgb24gdGhlIHNpZGUgZmFjaW5nIHRoZSBob3N0IHN0YXIgd2hpbGUgdGhlIHJlc3Qgb2YgaXRzIHN1cmZhY2UgaXMgbWFkZSBvZiBpY2UgYW5kIHJvY2tzLgoKQmVjYXVzZSBtb3N0IHBsYW5ldGFyeSBib2RpZXMgaGF2ZSBhIG5hdHVyYWwgdGVuZGVuY3kgdG93YXJkIGJlY29taW5nIHRpZGFsbHkgbG9ja2VkIHRvIHRoZWlyIGhvc3QgYm9keSBvbiBhIGxvbmcgZW5vdWdoIHRpbWVsaW5lLCBpdCBpcyB0aG91Z2h0IHRoYXQgZXllYmFsbCBwbGFuZXRzIG1heSBiZSBjb21tb24gYW5kIGNvdWxkIGhvc3QgbGlmZSwgcGFydGljdWxhcmx5IGluIHBsYW5ldGFyeSBzeXN0ZW1zIG9yYml0aW5nIHJlZCBhbmQgYnJvd24gZHdhcmYgc3RhcnMgd2hpY2ggaGF2ZSBsaWZlc3BhbnMgbXVjaCBsb25nZXIgdGhhbiBvdGhlciBtYWluIHNlcXVlbmNlIHN0YXJzLgoKS2VwbGVyLTE2NTJiIGlzIHBvdGVudGlhbGx5IGFuIGV5ZWJhbGwgcGxhbmV0LiBUaGUgVFJBUFBJU1QtMSBzeXN0ZW0gbWF5IGNvbnRhaW4gc2V2ZXJhbCBzdWNoIHBsYW5ldHMuCgpJbWFnZSBjcmVhdGVkIGJ5IFBhYmxvIENhcmxvcyBCdWRhc3NpIGluIDIwMjMgKHBhYmxvY2FybG9zYnVkYXNzaS5jb20pADhCSU0EJQAAAAAAEE8foQ+iO94YJbbxJYPp3gH/4gIcSUNDX1BST0ZJTEUAAQEAAAIMbGNtcwIQAABtbnRyUkdCIFhZWiAH3AABABkAAwApADlhY3NwQVBQTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9tYAAQAAAADTLWxjbXMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAApkZXNjAAAA/AAAAF5jcHJ0AAABXAAAAAt3dHB0AAABaAAAABRia3B0AAABfAAAABRyWFlaAAABkAAAABRnWFlaAAABpAAAABRiWFlaAAABuAAAABRyVFJDAAABzAAAAEBnVFJDAAABzAAAAEBiVFJDAAABzAAAAEBkZXNjAAAAAAAAAANjMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB0ZXh0AAAAAEZCAABYWVogAAAAAAAA9tYAAQAAAADTLVhZWiAAAAAAAAADFgAAAzMAAAKkWFlaIAAAAAAAAG+iAAA49QAAA5BYWVogAAAAAAAAYpkAALeFAAAY2lhZWiAAAAAAAAAkoAAAD4QAALbPY3VydgAAAAAAAAAaAAAAywHJA2MFkghrC/YQPxVRGzQh8SmQMhg7kkYFUXdd7WtwegWJsZp8rGm/fdPD6TD////AABEIABAAEAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2wBDAAwMDAwMDBQMDBQdFBQUHScdHR0dJzEnJycnJzE7MTExMTExOzs7Ozs7OztHR0dHR0dTU1NTU11dXV1dXV1dXV3/2wBDAQ4PDxgWGCgWFihhQjZCYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWH/3QAEAAH/2gAMAwEAAhEDEQA/AOR07TEaD7TPF5meQCSAB07c5NXdU0W0RY57X9yGHKsSRnGeO9N07WrMQCG/DKU+6y9COuCPaqer6yb5gsOQi9Kbt0Ef/9k=",
+      "mediaCount": 1
+    },
+    "2025-11-16-aattoprokash": {
+      "id": "2025-11-16-aattoprokash",
+      "title": "Aattoprokash",
+      "subtitle": "",
+      "date": "2025-11-16",
+      "place": null,
+      "categories": [
+        "poems"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": null,
+      "lqip": null,
+      "mediaCount": 0
+    },
+    "2026-01-01-new-year-26": {
+      "id": "2026-01-01-new-year-26",
+      "title": "New Year 26",
+      "subtitle": "",
+      "date": "2026-01-01",
+      "place": null,
+      "categories": [
+        "poems"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": null,
+      "lqip": null,
+      "mediaCount": 0
+    },
+    "2026-04-30-what-was-in-my-doctoral-journey": {
+      "id": "2026-04-30-what-was-in-my-doctoral-journey",
+      "title": "What Was in My Doctoral Journey?",
+      "subtitle": "",
+      "date": "2026-04-30",
+      "place": null,
+      "categories": [
+        "essays"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2026-04-30-what-was-in-my-doctoral-journey/01.thumb.webp",
+      "lqip": "data:image/webp;base64,UklGRoQCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgglgAAAPABAJ0BKhAAEAADgFolsAJ0BiikybuMgAD+rSTOHPmaSbZ/j8sYu2hEqMb/j/qyAHWFWcPOtlmPG9YG5KSFFc9cpIrZFlSH+z1hRytjqkdsjQrMLqW74Mv6bjZRRD5IQiaiJIld/LRlmbM/uDiDe+asd06GamyTRs3rUUbZhkLKQvOm38NF16vby4H9g0gToTKPMhjIAA==",
+      "mediaCount": 2
+    },
+    "2026-05-18-a-question-bank-populated-through-my-phd": {
+      "id": "2026-05-18-a-question-bank-populated-through-my-phd",
+      "title": "A Question Bank populated through my PhD",
+      "subtitle": "",
+      "date": "2026-05-18",
+      "place": null,
+      "categories": [
+        "teaching"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": null,
+      "lqip": null,
+      "mediaCount": 0
+    },
+    "2026-06-01-tryst-with-fluid-mechanics": {
+      "id": "2026-06-01-tryst-with-fluid-mechanics",
+      "title": "Tryst with Fluid Mechanics",
+      "subtitle": "Flowing through life - inspiration to be fluid",
+      "date": "2026-06-01",
+      "place": null,
+      "categories": [
+        "essays",
+        "research"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2026-06-01-tryst-with-fluid-mechanics/01.thumb.webp",
+      "lqip": "data:image/webp;base64,UklGRkACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggUgAAAHABAJ0BKhAAEAADgFolnAAB+l+AAP6v2mUWu9ZXSqAl5vJ/JEib7ZCxyuvqz014RWxqpeNHL+VQMHq3w4Rq1nAf63uP8xe6OkaBuB6j3bCAAAA=",
+      "mediaCount": 2
+    },
+    "2026-06-15-symbolic-regression-dispersion": {
+      "id": "2026-06-15-symbolic-regression-dispersion",
+      "title": "Dispersion relations from data",
+      "subtitle": "PySR and Dedalus",
+      "date": "2026-06-15",
+      "place": null,
+      "categories": [
+        "ai-and-computing"
+      ],
+      "tags": [
+        "symbolic regression",
+        "PySR",
+        "Dedalus"
+      ],
+      "order": 0,
+      "thumb": "/media/posts/2026-06-15-symbolic-regression-dispersion/01.thumb.jpg",
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAbgBuAAD/4QCARXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAIdpAAQAAAABAAAATgAAAAAAAABuAAAAAQAAAG4AAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAAABCgAwAEAAAAAQAAAAUAAAAA/+0AOFBob3Rvc2hvcCAzLjAAOEJJTQQEAAAAAAAAOEJJTQQlAAAAAAAQ1B2M2Y8AsgTpgAmY7PhCfv/AABEIAAUAEAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2wBDAAwMDAwMDBQMDBQdFBQUHScdHR0dJzEnJycnJzE7MTExMTExOzs7Ozs7OztHR0dHR0dTU1NTU11dXV1dXV1dXV3/2wBDAQ4PDxgWGCgWFihhQjZCYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWH/3QAEAAH/2gAMAwEAAhEDEQA/APUCCc80Y54pT1NHcUAf/9k=",
+      "mediaCount": 2
+    },
+    "2026-09-13-sanskriti-yr": {
+      "id": "2026-09-13-sanskriti-yr",
+      "title": "Sanskriti YR",
+      "subtitle": "",
+      "date": "2026-09-13",
+      "place": null,
+      "categories": [
+        "meditation",
+        "mountains",
+        "mindfulness",
+        "travel"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2026-09-13-sanskriti-yr/01.thumb.webp",
+      "lqip": "data:image/webp;base64,UklGRnACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggggAAAFACAJ0BKhAAEAADgFolkAJ0Bigf2Yhyj6WJkAD+6Yf0A3cPgZvhv0swZVeV8Vb22XjV7w9RNGbxlR9peZar+52E6/pydrZn9D+z2vomSIMWt2q/3mIlKn/eRyry7kiZHPJMDoScveu8kK2OR+o/4JUlkWo8k+SWP28LKt2A2TCoAAA=",
+      "mediaCount": 1
+    },
+    "2026-12-05-harmonica": {
+      "id": "2026-12-05-harmonica",
+      "title": "Harmonica",
+      "subtitle": "A small mouth piece",
+      "date": "2026-12-05",
+      "place": null,
+      "categories": [
+        "music"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": null,
+      "lqip": null,
+      "mediaCount": 0
+    },
+    "2026-12-07-planetary-atmospheres-as-bells": {
+      "id": "2026-12-07-planetary-atmospheres-as-bells",
+      "title": "Planetary atmospheres as bells",
+      "subtitle": "Every planet resonates close to its natural frequency",
+      "date": "2026-12-07",
+      "place": null,
+      "categories": [
+        "planets"
+      ],
+      "tags": [],
+      "order": 0,
+      "thumb": "/media/posts/2026-12-07-planetary-atmospheres-as-bells/01.thumb.webp",
+      "lqip": "data:image/webp;base64,UklGRlYCAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggaAAAADACAJ0BKhAAEAADgFolAE6AxW6hlkVRbR2AAP7zgrqMnq+Kh1oGaN5oLH0fojETmyvXtW8kXTtwi93IBeLDSJPeVWh4puwbl+HHk7bcBoN2rvCHuDK7syWTYbushzXEKWr3tLmGAAAA",
+      "mediaCount": 1
+    }
+  }
+}

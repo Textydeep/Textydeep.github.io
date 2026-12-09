@@ -1,0 +1,36 @@
+{
+  "id": "2023-06-05-granular-segregation-in-spiti",
+  "title": "Granular Segregation in Spiti",
+  "subtitle": "",
+  "date": "2023-06-05",
+  "place": null,
+  "categories": [
+    "asteroids",
+    "mountains"
+  ],
+  "tags": [],
+  "body": "I recently took a trip to Spiti in Himachal Pradesh, a region on the leeward side of the mountain range that separates it from Manali, which is lush green. The mountains of Spiti are greatly barren and devoid of vegetation — I could not spot a single tree. This is primarily because of the lack of rainfall. Naturally, the landscape is very granular. Having spent some time learning about granular materials during my Masters, this place appeared very relatable to me.\n\nOn the slopes, you'll see something interesting: landslides. Not the typical ones where a chunk of landmass scrapes off the side of a mountain. These are shallow landslides with polydisperse grains. But you know what is even more interesting? **Segregation.** The bigger rocks and boulders are down at the bottom, and the fine particles are up the slope — a clear pattern of grain segregation. You'll also spot small landslides somewhere mid-slope where a similar pattern is repeated.\n\n# Why does this happen?\n\nWell, it's not a new discovery, unfortunately. Scientists and researchers have spent years figuring this out. One may check [this review article](https://www.annualreviews.org/doi/pdf/10.1146/annurev-fluid-122316-045201) for an in-depth treatment. Otherwise, here is an explanation for the layperson.\n\nWhen a granular mixture moves down a slope, the bumpy base adds excitation to the flow in the direction normal to the base, against gravity. Additionally, different layers of the flow move at different velocities due to frictional resistance from the base — this is called **shearing**. Because the grains collide with one another due to the energy inputted, the smaller grains keep falling into the voids that form beneath them. As a result, the bigger grains rise to the top as the landslide progresses downwards.\n\nBigger grains have greater inertia and are hence slowed down less by frictional effects. They move ahead and reach the bottom of the slope much faster. The small particles experience greater retardation and lag behind, forming the graded pattern you see on the hillside.\n\n# Beyond Earth\n\nThere are extra-terrestrial instances of granular segregation as well. Asteroid Itokawa, for example, shows a clear spatial separation of large boulders and fine regolith on its surface — thought to be a result of similar size-sorting processes acting over long timescales under the asteroid's weak gravity.\n\nThe slightly heavier scientific terms for these phenomena are the **Brazil Nut Effect**, **Kinetic Sieving**, and **Squeeze Expulsion** — each explaining different aspects of size sorting under combinations of gravitation, convection, and other physical parameters. But that is for another day.",
+  "media": [
+    {
+      "src": "/media/posts/2023-06-05-granular-segregation-in-spiti/01.jpg",
+      "thumb": "/media/posts/2023-06-05-granular-segregation-in-spiti/01.thumb.jpg",
+      "w": 1600,
+      "h": 1600,
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QCARXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAIdpAAQAAAABAAAATgAAAAAAAABIAAAAAQAAAEgAAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAAABCgAwAEAAAAAQAAABAAAAAA/8IAEQgAEAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAMCBAEFAAYHCAkKC//EAMMQAAEDAwIEAwQGBAcGBAgGcwECAAMRBBIhBTETIhAGQVEyFGFxIweBIJFCFaFSM7EkYjAWwXLRQ5I0ggjhU0AlYxc18JNzolBEsoPxJlQ2ZJR0wmDShKMYcOInRTdls1V1pJXDhfLTRnaA40dWZrQJChkaKCkqODk6SElKV1hZWmdoaWp3eHl6hoeIiYqQlpeYmZqgpaanqKmqsLW2t7i5usDExcbHyMnK0NTV1tfY2drg5OXm5+jp6vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAQIAAwQFBgcICQoL/8QAwxEAAgIBAwMDAgMFAgUCBASHAQACEQMQEiEEIDFBEwUwIjJRFEAGMyNhQhVxUjSBUCSRoUOxFgdiNVPw0SVgwUThcvEXgmM2cCZFVJInotIICQoYGRooKSo3ODk6RkdISUpVVldYWVpkZWZnaGlqc3R1dnd4eXqAg4SFhoeIiYqQk5SVlpeYmZqgo6SlpqeoqaqwsrO0tba3uLm6wMLDxMXGx8jJytDT1NXW19jZ2uDi4+Tl5ufo6ery8/T19vf4+fr/2wBDAAwMDAwMDBQMDBQdFBQUHScdHR0dJzEnJycnJzE7MTExMTExOzs7Ozs7OztHR0dHR0dTU1NTU11dXV1dXV1dXV3/2wBDAQ4PDxgWGCgWFihhQjZCYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWH/2gAMAwEAAhEDEQAAAXKm+zb/2gAIAQEAAQUCVJKWZFKTkC6l/wD/2gAIAQMRAT8BoP8A/9oACAECEQE/Adxf/9oACAEBAAY/AvJ40fp2/8QAMxABAAMAAgICAgIDAQEAAAILAREAITFBUWFxgZGhscHw0RDh8SAwQFBgcICQoLDA0OD/2gAIAQEAAT8hgOEM5XahPZYH9uL6G//aAAwDAQACEQMRAAAQT//EADMRAQEBAAMAAQIFBQEBAAEBCQEAESExEEFRYSBx8JGBobHRweHxMEBQYHCAkKCwwNDg/9oACAEDEQE/EFr/2gAIAQIRAT8QA+b/2gAIAQEAAT8QwSAYdn7s0IIl/poQ6ORCInkXksSQ88oCHzv1f//Z",
+      "alt": "Granular segregation visible on a Spiti hillside landslide",
+      "caption": "Granular segregation visible on a Spiti hillside landslide"
+    },
+    {
+      "src": "/media/posts/2023-06-05-granular-segregation-in-spiti/02.jpg",
+      "thumb": "/media/posts/2023-06-05-granular-segregation-in-spiti/02.thumb.jpg",
+      "w": 671,
+      "h": 671,
+      "lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgAEAAQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMADAwMDAwMFAwMFB0UFBQdJx0dHR0nMScnJycnMTsxMTExMTE7Ozs7Ozs7O0dHR0dHR1NTU1NTXV1dXV1dXV1dXf/bAEMBDg8PGBYYKBYWKGFCNkJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYf/dAAQAAf/aAAwDAQACEQMRAD8A8wht57htsKFj7CuwXwzDbaLPe6g22VRlcHgen1yeK1LfVvD9tBv87JI+6EOR7YxgVyus64+qfuYV8q3Q5Ck8k+p/woA//9k=",
+      "alt": "Asteroid Itokawa showing spatial separation of boulders and fine regolith",
+      "caption": "Asteroid Itokawa showing spatial separation of boulders and fine regolith"
+    }
+  ],
+  "order": 0,
+  "createdAt": "2026-09-13T00:00:00Z",
+  "updatedAt": "2026-09-13T00:00:00Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "indian-instruments",
+  "title": "Indian Instruments",
+  "blurb": "Sitar, tabla, and bamboo flute",
+  "links": [
+    "sitar",
+    "tabla",
+    "bamboo-flute"
+  ],
+  "posts": [],
+  "order": 1,
+  "pinnedPosts": [],
+  "pinnedLinks": [],
+  "images": [],
+  "createdAt": "2026-08-24T09:00:00Z",
+  "updatedAt": "2026-09-13T17:12:44Z"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2025-02-10-atmospheric-thermodynamics-stability-and-the-adiabatic-parcel",
+  "title": "Atmospheric Thermodynamics: Stability and the Adiabatic Parcel",
+  "subtitle": "",
+  "date": "2025-02-10",
+  "place": null,
+  "categories": [
+    "planets"
+  ],
+  "tags": [],
+  "body": "Thanks to my friend Harshil — who has recently taken an interest in atmospheric physics — I got the chance not only to revise my own understanding but also to fill some long-standing gaps in how I think about the thermodynamics of atmospheres. For me, it always begins with a simple but fundamental question: **what happens to an air parcel if you move it up or down without letting it exchange heat with its surroundings?** Will it return to where it came from, or will it keep drifting away?\n\nWhen I picture a **stable** atmosphere, I immediately imagine a nicely **stratified** one: heavier layers below, lighter layers above. Earth's **stratosphere** is a perfect example. There, temperature actually *increases* with height because ozone absorbs UV radiation — and this temperature inversion strongly resists vertical motion. The **troposphere**, on the other hand, behaves very differently: temperature generally *decreases* with height, which encourages vertical mixing. That's why the troposphere is filled with rising thermals, clouds, storms — all the signs of an atmosphere that is only conditionally stable and often convectively active. Of course, water vapor adds another layer of complexity, so let's set moisture aside for now.\n\n# Three ingredients\n\nTo understand atmospheric stability in a clean, dry framework, we really just need three ingredients:\n\n1. **The first law of thermodynamics** — which we use to describe what happens during adiabatic (no-heat-exchange) processes.\n2. **The ideal gas law** — our equation linking pressure, temperature, and density.\n3. **Hydrostatic balance** — the idea that, on large scales, upward pressure forces balance downward gravity. Even though convection involves vertical motion, those motions are still small compared to the dominant horizontal flows, so hydrostatic balance remains a good background state.\n\n# The adiabatic parcel\n\nWhenever an air parcel is displaced, it tries to adjust to its new environment — but different adjustments happen on different timescales. **Pressure adjusts almost instantly** (at the speed of sound), so the parcel always stays in pressure equilibrium with its surroundings. **Temperature adjusts more slowly**, so during rapid vertical displacements we can safely say the parcel does not have time to exchange heat with its environment. That's what makes the motion **adiabatic**.\n\nAn adiabatic process is simply one where the parcel does work (expands or contracts) **without gaining or losing heat**. According to the first law, any mechanical work done by or on the parcel shows up directly as a change in its internal energy — and therefore its temperature.\n\nUsing the first law, we can derive how a parcel's temperature changes when it moves from one pressure level to another *along an adiabatic path*. This only requires knowing its initial pressure and temperature, the final pressure, and two constants: `C_p` (specific heat at constant pressure) and `R` (the gas constant for dry air). Notice that we don't need the ideal gas law to compute this temperature change. **We need the ideal gas law only when we want density**, because stability ultimately depends on comparing **parcel density after its adiabatic adjustment** with the **ambient density at the same height**.\n\n# The stability criterion\n\nAnd that's the key idea:\n\n> If the lifted parcel ends up *denser* than the surrounding air, it sinks back — the atmosphere is **stable**. If it ends up *lighter*, it keeps rising — the atmosphere is **unstable**.\n\nThis simple comparison, built on our three basic ingredients, is what decides the fate of an air parcel and, ultimately, the character of the atmosphere itself.\n\n> Written with Harshil in mind. Post polished with the help of ChatGPT.",
+  "media": [
+    {
+      "src": "/media/posts/2025-02-10-atmospheric-thermodynamics-stability-and-the-adiabatic-parcel/01.webp",
+      "thumb": "/media/posts/2025-02-10-atmospheric-thermodynamics-stability-and-the-adiabatic-parcel/01.thumb.webp",
+      "w": 539,
+      "h": 539,
+      "lqip": "data:image/webp;base64,UklGRlACAABXRUJQVlA4WAoAAAAgAAAADwAADwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggYgAAADACAJ0BKhAAEAADgFolAE6AxdfhPugKKsdQAP71Q0PdfdNqDko6te2x3hnMNlbtbzeBtmmbdPWa9HZuczpIIX+I5n7c9U6fzEjxJZ3FpsBeLEa+EUdg2j5E1OpxADuAAcAA",
+      "alt": "",
+      "caption": ""
+    }
+  ],
+  "order": 0,
+  "createdAt": "2026-09-13T00:00:00Z",
+  "updatedAt": "2026-12-07T11:10:14Z"
+}
