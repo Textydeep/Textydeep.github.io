@@ -15,27 +15,6 @@ const LATELY = 8;
 // How many "Show more" adds and "Show less" takes away.
 const STEP = 4;
 
-/**
- * The opening clause of the introduction, which is already an arresting line.
- *
- * Cut at the colon where there is one: the half before it stands on its own,
- * and the whole sentence is too long to set at display size.
- */
-function openingOf(intro) {
-  const first = String(intro || '').split(/\n\n/)[0] || '';
-  const colon = first.indexOf(':');
-  if (colon > 20) return first.slice(0, colon);
-  const stop = first.indexOf('. ');
-  return stop === -1 ? first : first.slice(0, stop + 1);
-}
-
-/** The same as plain words: the introduction is Markdown, a headline is not. */
-function headlineFrom(intro) {
-  return openingOf(intro).replace(/\*\*|\*|`/g, '');
-}
-
-// Past this many characters the headline is a sentence, not a clause, and is
-// set smaller.
 const LONG_HEADLINE = 60;
 
 /** The strip that names a part of the landing page. */
@@ -157,40 +136,35 @@ export function renderHome(stage, { onOpenCategory, onOpenPost }) {
     top.append(photo);
   }
 
-  const heading = document.createElement('h1');
-  heading.className = 'opening__headline';
-  heading.textContent = headlineFrom(profile.intro) || profile.name;
-
-  const who = document.createElement('p');
-  who.className = 'opening__who';
-  who.textContent = [profile.name, profile.jobTitle, profile.affiliation]
-    .filter(Boolean).join(' — ');
-
-  const intro = document.createElement('div');
-  intro.className = 'opening__intro';
-  const paragraphs = String(profile.intro || '').split('\n\n');
-  if (heading.textContent.length > LONG_HEADLINE) {
-    heading.classList.add('opening__headline--long');
-  }
-  // What the headline took is trimmed rather than repeated, and the sentence it
-  // leaves behind gets its capital back. The rest is Markdown, so the words
-  // picked out in bold or italic in the profile show that way here.
-  const rest = (paragraphs[0] || '').slice(openingOf(profile.intro).length)
-    .replace(/^[:\s]+/, '')
-    .replace(/^./, (c) => c.toUpperCase());
-  const chunks = (rest ? [rest] : []).concat(paragraphs.slice(1))
-    .map((chunk) => chunk.trim()).filter(Boolean);
-  intro.innerHTML = renderMarkdown(chunks.join('\n\n'));
-
   const words = document.createElement('div');
   words.className = 'opening__words';
-  words.append(heading, who);
-  top.append(words);
+  const tagline = (profile.tagline || '').trim();
+  function line(field, value, tag = 'p') {
+    if (!value?.trim()) return;
+    const row = document.createElement(tag);
+    row.className = 'opening__' + field;
+    row.textContent = value.trim();
+    if (field === 'headline' && Array.from(row.textContent).length > LONG_HEADLINE) {
+      row.classList.add('opening__headline--long');
+    }
+    words.append(row);
+  }
+  line('name', profile.name, tagline ? 'p' : 'h1');
+  line('headline', tagline, 'h1');
+  line('job', profile.jobTitle);
+  line('affiliation', profile.affiliation);
+  if (words.childElementCount) top.append(words);
   // The picture and headline sit on the sky; the long text goes beneath it.
   const sky = document.createElement('div');
   sky.className = 'opening__sky';
   sky.append(top);
-  opening.append(sky, intro);
+  opening.append(sky);
+  if (profile.intro?.trim()) {
+    const intro = document.createElement('div');
+    intro.className = 'opening__intro';
+    intro.innerHTML = renderMarkdown(profile.intro);
+    opening.append(intro);
+  }
   // The picture behind the words is NASA's, and says so.
   const credit = document.createElement('p');
   credit.className = 'opening__credit';

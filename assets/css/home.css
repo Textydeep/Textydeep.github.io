@@ -73,8 +73,7 @@
   from { transform: translate(-50%, -50%) rotate(0deg); }
   to   { transform: translate(-50%, -50%) rotate(360deg); }
 }
-.opening__headline,
-.opening__who { text-shadow: 0 2px 18px rgba(0, 0, 0, 0.65); }
+.opening__words { text-shadow: 0 2px 18px rgba(0, 0, 0, 0.65); }
 @media (prefers-reduced-motion: reduce) {
   .opening__sky::before { animation: none; }
 }
@@ -102,7 +101,19 @@
   gap: clamp(1.6rem, 4vw, 3.5rem);
   text-align: left;
 }
-.opening__words { flex: 1 1 auto; min-width: 0; }
+.opening__words {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+.opening__name {
+  font-size: clamp(1.4rem, 2.3vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.opening__words > * + * { margin-top: 0.85rem; }
 
 .opening__photo {
   flex: 0 0 auto;
@@ -115,7 +126,7 @@
 }
 
 .opening__headline {
-  font-size: var(--t-display);
+  font-size: clamp(1.8rem, 12.5cqi, 5rem);
   font-weight: 700;
   line-height: 0.98;
   letter-spacing: -0.055em;
@@ -130,15 +141,21 @@
   letter-spacing: -0.04em;
 }
 
-.opening__who {
-  margin-top: 1.2rem;
-  font-size: var(--t-body);
-  color: var(--ink-2);
+.opening__job {
+  font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+  line-height: 1.35;
 }
+.opening__affiliation {
+  font-size: clamp(1rem, 1.3vw, 1.125rem);
+  color: var(--ink-2);
+  line-height: 1.4;
+}
+.opening__job + .opening__affiliation { margin-top: 0.2rem; }
 
 /* On a phone there is no room beside the picture, so the row stacks. */
 @media (max-width: 40rem) {
   .opening__top { flex-direction: column; align-items: flex-start; }
+  .opening__words { width: 100%; }
 }
 
 /* As wide as the area panels below it, so the page keeps one edge. */

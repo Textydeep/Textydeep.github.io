@@ -48,7 +48,7 @@ def load():
 
 def build_head(profile, site):
     name = profile["name"]
-    description = profile.get("seoDescription") or profile.get("tagline", "")
+    description = (profile.get("tagline") or "").strip() or profile.get("seoDescription") or name
     photo = site + profile.get("photo", "")
     card = site + SOCIAL_CARD
 
@@ -139,21 +139,6 @@ def children_of(record):
     return out
 
 
-def opening_of(intro):
-    """The opening clause as written, cut at the colon where there is one."""
-    first = str(intro or "").split("\n\n")[0]
-    colon = first.find(":")
-    if colon > 20:
-        return first[:colon]
-    stop = first.find(". ")
-    return first if stop == -1 else first[:stop + 1]
-
-
-def headline_from(intro):
-    """The same as plain words: the introduction is Markdown."""
-    return re.sub(r"\*\*|\*|`", "", opening_of(intro))
-
-
 def inline(text):
     """Bold and italic, the marks the introduction uses, on escaped text."""
     out = esc(text)
@@ -191,34 +176,38 @@ def build_hero(profile):
         out.append(
             f'      <img class="opening__photo" src="{esc(profile["photo"])}"'
             f' alt="{esc(name)}" width="148" height="148" decoding="async">')
+    tagline = (profile.get("tagline") or "").strip()
+    lines = []
+    for field, value, tag in (
+        ("name", name, "p" if tagline else "h1"),
+        ("headline", tagline, "h1"),
+        ("job", profile.get("jobTitle"), "p"),
+        ("affiliation", profile.get("affiliation"), "p"),
+    ):
+        text = (value or "").strip()
+        if not text:
+            continue
+        classes = "opening__" + field
+        if field == "headline" and len(text) > LONG_HEADLINE:
+            classes += " opening__headline--long"
+        lines.append(f'        <{tag} class="{classes}">{esc(text)}</{tag}>')
+    if lines:
+        out += ['      <div class="opening__words">', *lines, "      </div>"]
     out += [
-        '      <div class="opening__words">',
-        '      <h1 class="opening__headline'
-        + (" opening__headline--long"
-           if len(headline_from(profile.get("intro"))) > LONG_HEADLINE else "")
-        + f'">{esc(headline_from(profile.get("intro")))}</h1>',
-        '      <p class="opening__who">'
-        + esc(" — ".join(x for x in (name, profile.get("jobTitle"),
-                                     profile.get("affiliation")) if x))
-        + "</p>",
-        "      </div>",
         "      </div>",
         # The picture behind the words is NASA's, and says so (as home.js does).
         '      <p class="opening__credit">Jupiter’s south pole, from the Juno'
         ' spacecraft. NASA/JPL-Caltech/SwRI/MSSS/Betsy Asher Hall/Gervasio Robles</p>',
         "      </div>",
-        '      <div class="opening__intro">',
     ]
-    paragraphs = str(profile.get("intro", "")).split("\n\n")
-    headline = opening_of(profile.get("intro"))
-    rest = re.sub(r"^[:\s]+", "", (paragraphs[0] if paragraphs else "")[len(headline):])
-    # The headline took the opening clause; give the remainder its capital back.
-    rest = rest[:1].upper() + rest[1:]
-    for chunk in ([rest] if rest else []) + paragraphs[1:]:
-        if chunk.strip():
-            out.append(f"        <p>{inline(chunk.strip())}</p>")
+    intro = profile.get("intro") or ""
+    if intro.strip():
+        out.append('      <div class="opening__intro">')
+        for chunk in intro.split("\n\n"):
+            if chunk.strip():
+                out.append(f"        <p>{inline(chunk.strip())}</p>")
+        out.append("      </div>")
     out += [
-        "      </div>",
         "    </section>",
         '    <h2 class="strip">Basis vectors</h2>',
         '    <div id="areas">',

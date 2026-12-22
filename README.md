@@ -49,11 +49,10 @@ one to a row on a narrow one. Every other panel is inverted; two to a row, the
 inverted ones fall as a chequerboard, which `home.js` works out from the
 window's width.
 
-**The introduction** in `content/profile.json` is Markdown. Its first sentence
-(or the clause before a colon) becomes the landing page's headline, as plain
-words, and is set smaller when it runs past sixty characters. The rest follows
-as paragraphs, with `**bold**` and `*italic*` shown as written. The phone app
-shows the same text on its About page.
+**The profile** in `content/profile.json` follows the app’s About page.
+The name sits above the tagline, which is the main headline. The job and
+affiliation each have their own line. The full Markdown introduction follows
+below the picture. Blank fields are omitted.
 
 **Two headings** split the landing page: "Basis vectors" above the areas and
 "Linear and nonlinear combinations" above the newest posts.
