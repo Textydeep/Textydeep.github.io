@@ -135,11 +135,12 @@ function applyTheme(theme) {
   themeToggle.setAttribute('aria-pressed', String(dark));
   themeToggle.title = dark ? 'Switch to the light version' : 'Switch to the dark version';
   if (themeColor) themeColor.setAttribute('content', dark ? '#101114' : '#FFFFFF');
-  try { localStorage.setItem(THEME_KEY, theme); } catch (error) { /* private mode */ }
 }
 
 themeToggle.addEventListener('click', () => {
-  applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+  const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  applyTheme(theme);
+  try { localStorage.setItem(THEME_KEY, theme); } catch (error) { /* private mode */ }
 });
 
 // --- what to draw ----------------------------------------------------------

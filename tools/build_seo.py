@@ -202,10 +202,19 @@ def build_hero(profile):
     ]
     intro = profile.get("intro") or ""
     if intro.strip():
-        out.append('      <div class="opening__intro">')
-        for chunk in intro.split("\n\n"):
-            if chunk.strip():
-                out.append(f"        <p>{inline(chunk.strip())}</p>")
+        body_only = bool(re.match(r"\r?\n[ \t]*\r?\n", intro))
+        classes = "opening__intro" + (" opening__intro--body-only" if body_only else "")
+        out.append(f'      <div class="{classes}">')
+        paragraphs = [p.strip() for p in re.split(r"\r?\n[ \t]*\r?\n", intro) if p.strip()]
+        count = 2 if not body_only and len(paragraphs) > 2 and len(" ".join(paragraphs[:2]).split()) <= 80 else 1
+        for chunk in paragraphs[:count]:
+            out.append(f"        <p>{inline(chunk)}</p>")
+        if len(paragraphs) > count:
+            out.append('        <details class="opening__more">')
+            out.append('          <summary><span>More about me</span><span>Show less</span></summary>')
+            for chunk in paragraphs[count:]:
+                out.append(f"          <p>{inline(chunk)}</p>")
+            out.append("        </details>")
         out.append("      </div>")
     out += [
         "    </section>",

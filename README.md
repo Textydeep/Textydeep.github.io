@@ -51,8 +51,10 @@ window's width.
 
 **The profile** in `content/profile.json` follows the app’s About page.
 The name sits above the tagline, which is the main headline. The job and
-affiliation each have their own line. The full Markdown introduction follows
-below the picture. Blank fields are omitted.
+affiliation each have their own line. The app combines Opening paragraph and Reading column in `intro` with a blank line. An empty lead keeps the body in normal type.
+For bios with three or more paragraphs, the second is also shown if the pair
+fits in 80 words. “More about me” reveals any remaining paragraphs.
+Blank fields are omitted.
 
 **Two headings** split the landing page: "Basis vectors" above the areas and
 "Linear and nonlinear combinations" above the newest posts.
@@ -183,10 +185,8 @@ phone app.
 
 ## Light and dark
 
-Light is what everyone gets, whatever their system is set to. The sun in the top
-bar switches to dark and remembers the choice. A short script in the `<head>`
-re-applies that choice before the stylesheets paint, so returning in dark mode
-does not flash white first.
+Dark is the default. The theme switch in the top bar remembers a visitor’s
+choice. The page restores a saved light theme before the stylesheets paint.
 
 ## Being found
 

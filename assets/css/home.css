@@ -146,11 +146,13 @@
   line-height: 1.35;
 }
 .opening__affiliation {
-  font-size: clamp(1rem, 1.3vw, 1.125rem);
-  color: var(--ink-2);
-  line-height: 1.4;
+  font-size: clamp(1.18rem, 1.8vw, 1.5rem);
+  font-weight: 600;
+  color: #d6c6ff;
+  line-height: 1.3;
+  text-wrap: balance;
 }
-.opening__job + .opening__affiliation { margin-top: 0.2rem; }
+.opening__job + .opening__affiliation { margin-top: 0.75rem; }
 
 /* On a phone there is no room beside the picture, so the row stacks. */
 @media (max-width: 40rem) {
@@ -158,36 +160,53 @@
   .opening__words { width: 100%; }
 }
 
-/* As wide as the area panels below it, so the page keeps one edge. */
+/* The opening paragraph leads into a single, quieter reading column. */
 .opening__intro {
-  /* On the same edges as the strips and panels below. */
   width: 100%;
-  max-width: calc(68rem + 2 * clamp(1rem, 3vw, 1.5rem));
-  margin: clamp(1.6rem, 4vh, 2.6rem) auto 0;
-  padding: 0 clamp(1rem, 3vw, 1.5rem);
+  max-width: 46rem;
+  margin: clamp(2rem, 5vw, 4rem) auto clamp(1rem, 3vw, 2rem);
+  padding: 0 clamp(1.25rem, 4vw, 2rem);
   text-align: left;
-  /* A little above the body size: this is the page's main piece of reading. */
-  font-size: 1.15rem;
-  line-height: 1.62;
-  color: var(--ink-2);
+  overflow-wrap: anywhere;
 }
-/* The gap is padding under each paragraph, kept inside it. A margin would
-   spill into the top of the second column and push its first line down. */
-.opening__intro p { padding-bottom: 0.9rem; }
-.opening__intro p:last-child { padding-bottom: 0; }
-/* Two columns once there is room, which brings the line back to a length
-   that is comfortable to read. A paragraph is never split across them. */
-@media (min-width: 60.01rem) {
-  .opening__intro {
-    columns: 2;
-    column-gap: clamp(2rem, 4vw, 3.5rem);
-  }
-  .opening__intro p { break-inside: avoid; }
+.opening__intro:not(.opening__intro--body-only) > p:first-child {
+  font-size: clamp(1.4rem, 1rem + 1.1vw, 1.9rem);
+  line-height: 1.34;
+  letter-spacing: -0.022em;
+  color: var(--ink);
+  text-wrap: pretty;
 }
-/* The words picked out in the profile: full ink against the quieter text. */
-.opening__intro strong { font-weight: 600; color: var(--ink); }
+.opening__intro p + p,
+.opening__more > summary + * { margin-top: 1.4rem; }
+.opening__intro strong { font-weight: inherit; }
+.opening__intro:not(.opening__intro--body-only) > p:first-child strong:first-of-type { font-weight: 550; }
 .opening__intro em { color: var(--accent); }
-
+.opening__more { margin-top: 1rem; }
+.opening__more summary {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 44px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--accent);
+  cursor: pointer;
+  list-style: none;
+}
+.opening__more summary::-webkit-details-marker { display: none; }
+.opening__more summary:hover { text-decoration: underline; text-underline-offset: 0.22em; }
+.opening__more:not([open]) summary span:last-child,
+.opening__more[open] summary span:first-child { display: none; }
+.opening__more summary::after {
+  content: "";
+  width: 0.45em;
+  height: 0.45em;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-0.1em) rotate(45deg);
+}
+.opening__more[open] summary::after { transform: translateY(0.1em) rotate(225deg); }
 
 /* ---------- the strips that name each part ---------------------------------- */
 
@@ -435,7 +454,10 @@
   gap: 0.7rem 1.1rem;
   text-align: center;
 }
-.thanks__words {
+.thanks__words,
+.opening__intro > p:not(:first-child),
+.opening__intro--body-only > p,
+.opening__more > p {
   font-size: var(--t-lead);
   font-weight: 500;
   line-height: 1.35;
@@ -453,7 +475,10 @@
 .thanks__word:focus .thanks__word-ta { display: none; }
 .thanks__word:hover .thanks__word-en,
 .thanks__word:focus .thanks__word-en { display: inline; }
-.thanks__words strong { font-weight: 700; color: var(--accent); }
+.thanks__words strong,
+.opening__intro > p:not(:first-child) strong:first-of-type,
+.opening__intro--body-only > p strong:first-of-type,
+.opening__more > p strong:first-of-type { font-weight: 700; color: var(--accent); }
 .thanks__link {
   flex: none;
   padding: 0.5rem 1.05rem;
@@ -567,5 +592,4 @@
   .area__inner--media,
   .area:nth-child(even) .area__inner--media { grid-template-columns: minmax(0, 1fr); }
   .area:nth-child(even) .area__inner--media > .area__words { order: 0; }
-  .opening__intro { text-align: left; }
 }

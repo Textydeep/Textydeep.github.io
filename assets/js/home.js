@@ -162,7 +162,20 @@ export function renderHome(stage, { onOpenCategory, onOpenPost }) {
   if (profile.intro?.trim()) {
     const intro = document.createElement('div');
     intro.className = 'opening__intro';
-    intro.innerHTML = renderMarkdown(profile.intro);
+    // The app reserves an empty first paragraph when only the body is set.
+    const bodyOnly = /^\r?\n[ \t]*\r?\n/.test(profile.intro);
+    if (bodyOnly) intro.classList.add('opening__intro--body-only');
+    const paragraphs = profile.intro.trim().split(/\r?\n[ \t]*\r?\n/).map(p => p.trim()).filter(Boolean);
+    // A short lead can share the preview with one paragraph of context.
+    const count = !bodyOnly && paragraphs.length > 2 && paragraphs.slice(0, 2).join(' ').split(/\s+/).length <= 80 ? 2 : 1;
+    intro.innerHTML = renderMarkdown(paragraphs.slice(0, count).join('\n\n'));
+    if (paragraphs.length > count) {
+      const more = document.createElement('details');
+      more.className = 'opening__more';
+      more.innerHTML = '<summary><span>More about me</span><span>Show less</span></summary>'
+        + renderMarkdown(paragraphs.slice(count).join('\n\n'));
+      intro.append(more);
+    }
     opening.append(intro);
   }
   // The picture behind the words is NASA's, and says so.
