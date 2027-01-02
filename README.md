@@ -282,3 +282,20 @@ The old site (`Textydeep/Deepayan-Banik`) and the old blog
 for both, and the repositories are kept as they were. Their old addresses
 under `textydeep.github.io/` now fall through to this site's `404.html`, which
 sends the visitor to the front page.
+
+## Perturbations
+
+The final main section above the footer links opens a passphrase prompt. Only submission requests
+`content/perturbations.enc`. This separate file is created by the regular Android
+Publish action and omitted from the public index and sitemap. Until the first
+approved publication there is no collection. Use HTTPS or localhost for Web Crypto.
+
+The v1 file is dot-separated: version, Base64 salt, Base64 nonce and Base64
+authenticated ciphertext. See Journal.kt and assets/js/perturbations.js.
+No real passphrases or unencrypted thoughts belong in the repository.
+Visitors can download ciphertext. A strong unique passphrase is essential.
+Lock clears the displayed timeline, as does a 30-minute idle timeout.
+
+Home shows the ten newest thoughts. See more opens the entire collection
+at `#/perturbations` in memory. Returning home, reloading, or opening
+the address directly requires unlocking again.

@@ -7,6 +7,7 @@
 // Every line should start with "ok"; the last line is the tally.
 
 import { render, plain } from '../../assets/js/markdown.js';
+import { thoughtStamp } from '../../assets/js/perturbations.js';
 import * as router from '../../assets/js/router.js';
 
 let pass = 0;
@@ -15,6 +16,12 @@ function is(label, actual, expected) {
   if (String(actual) === String(expected)) { pass++; return; }
   fail++;
   print(`FAIL ${label}\n  got:  ${actual}\n  want: ${expected}`);
+}
+
+is('archive route', router.parse(router.build({view:'perturbations'})).view, 'perturbations');
+for (const day of ['1st','2nd','3rd','11th','12th','13th','21st','22nd','23rd','31st']) {
+  const date = String(parseInt(day, 10)).padStart(2, '0');
+  is(day, thoughtStamp(`2027-01-${date}T00:03:00+05:30`), `${day} Jan 2027`);
 }
 
 // --- markdown --------------------------------------------------------------

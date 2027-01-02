@@ -19,6 +19,7 @@ export function parse(hash = location.hash) {
     .map(decodeURIComponent);
 
   if (!path.length) return { view: 'home', trail: [], postId: null };
+  if (path[0] === 'perturbations') return { view: 'perturbations', trail: [], postId: null };
   if (path[0] === 'latest') {
     const at = path.indexOf('p');
     return {
@@ -41,7 +42,7 @@ export function parse(hash = location.hash) {
 
 export function build({ view, trail = [], postId = null }) {
   const parts = [];
-  if (view === 'latest') parts.push('latest');
+  if (view === 'latest' || view === 'perturbations') parts.push(view);
   else if (view === 'category') parts.push('c', ...trail);
   if (postId) parts.push('p', postId);
   const suffix = parts.map(encodeURIComponent).join('/');

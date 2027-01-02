@@ -4,6 +4,7 @@
 // page introduces the areas, one section each, and Explore scrolls rather than
 // navigating anywhere.
 
+import { perturbations } from './perturbations.js';
 import * as data from './data.js';
 import { render as renderMarkdown } from './markdown.js';
 import { renderPie, slotOf } from './pie.js';
@@ -330,6 +331,8 @@ export function renderHome(stage, { onOpenCategory, onOpenPost }) {
     lately.append(inner);
     page.append(lately);
   }
+
+  page.append(strip('Perturbations'), perturbations());
 
   // --- elsewhere ----------------------------------------------------------
   const elsewhere = document.createElement('nav');

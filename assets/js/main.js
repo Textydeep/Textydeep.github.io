@@ -1,6 +1,7 @@
 // Wiring. Holds where the visitor is, listens to the address bar, and decides
 // what to draw. Everything else lives in the modules it calls.
 
+import { lockThoughts, perturbations } from './perturbations.js';
 import * as data from './data.js';
 import * as router from './router.js';
 import { renderSidebar } from './shell.js';
@@ -162,12 +163,14 @@ const openPost = (id) => router.go({
 });
 
 async function apply(state) {
+  lockThoughts();
+  const returning = current.view === 'perturbations';
   const trail = data.cleanTrail(state.trail || []);
   const focus = trail.length ? data.category(trail[trail.length - 1]) : null;
   current = { ...state, trail };
 
   // The front door takes the full width; everything else gets the index.
-  document.body.classList.toggle('is-home', state.view === 'home');
+  document.body.classList.toggle('is-home', state.view === 'home' || state.view === 'perturbations');
   setIndexOpen(false);
   if (state.view === 'latest' && !state.postId) allPosts.setAttribute('aria-current', 'page');
   else allPosts.removeAttribute('aria-current');
@@ -187,9 +190,25 @@ async function apply(state) {
     return;
   }
 
+  if (state.view === 'perturbations') {
+    const title = document.createElement('h1');
+    title.className = 'strip';
+    title.textContent = 'Perturbations';
+    stage.replaceChildren(title, perturbations(true));
+    document.title = `Perturbations — ${data.profile().name}`;
+    announce('Perturbations');
+    scrollTo(0, 0);
+    return;
+  }
+
   if (state.view === 'home') {
     renderHome(stage, { onOpenCategory: (id) => openTrail([id]), onOpenPost: openPost });
     document.title = data.profile().name;
+    if (returning) {
+      const gate = stage.querySelector('.perturbations');
+      gate.querySelector('button').focus({preventScroll:true});
+      gate.scrollIntoView({block:'end'});
+    }
     drawCrumbs(current);
     return;
   }
