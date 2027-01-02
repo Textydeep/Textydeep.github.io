@@ -596,9 +596,7 @@
 
 /* Passphrase gate and private reading column. */
 .perturbations { overflow-wrap: anywhere; }
-.perturbations > div:last-child { max-width: 42rem; }
-.perturbations__head button:last-child { margin-left: auto; }
-.perturbations__head { flex-wrap: wrap; row-gap: 0; }
+.perturbations > div { max-width: 42rem; }
 .perturbations__head, .perturbations form {
   display: flex;
   align-items: center;
@@ -607,6 +605,25 @@
 }
 .perturbations button { min-height: 44px; color: var(--accent); font-weight: 550; }
 .perturbations button:hover { text-decoration: underline; }
+.perturbations__head { flex-wrap: wrap; row-gap: 0.5rem; }
+.perturbations__head .perturbations__hint { margin: 0; flex: 1 1 10rem; }
+.perturbations__head button[aria-expanded] {
+  margin-left: auto;
+  min-width: 5.5em;
+  padding: 0.3rem 0.85rem;
+  border: 2px solid currentColor;
+  border-radius: var(--r-sm);
+  white-space: nowrap;
+}
+.perturbations__head button[aria-expanded]:hover {
+  background: var(--wash);
+  text-decoration: none;
+}
+.perturbations__head button[aria-expanded]:focus-visible {
+  outline-offset: -2px;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
 .perturbations__hint { color: var(--ink-2); margin-top: 0.4rem; }
 .perturbations form { margin: 1.25rem 0 0.5rem; }
 .perturbations input {

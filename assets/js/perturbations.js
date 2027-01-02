@@ -90,7 +90,7 @@ export function perturbations(archive = false) {
     panel.replaceChildren();
     toggle.textContent = 'Unlock';
     toggle.setAttribute('aria-expanded', 'false');
-    hint.hidden = false;
+    hint.style.visibility = '';
   }
   function touch() {
     if (expires && Date.now() >= expires) return lock();
@@ -163,7 +163,8 @@ export function perturbations(archive = false) {
       });
       panel.append(more);
     }
-    hint.hidden = true;
+    // Keep the toggle in place when the hint wraps on a narrow screen.
+    hint.style.visibility = 'hidden';
     toggle.textContent = 'Lock';
     if (section.isConnected) toggle.focus({preventScroll:true});
     toggle.setAttribute('aria-expanded', 'true');
